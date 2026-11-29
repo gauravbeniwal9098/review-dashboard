@@ -6490,6 +6490,16 @@
    "text": "The app works smoothly and doesn’t lag during use.",
    "title": ""
   },
+  "gp_b9edc618-4141-47ce-875b-9f26892f94c5": {
+   "app": "Altametrics DAR",
+   "author": "Liam John",
+   "date": "2026-11-27",
+   "id": "gp_b9edc618-4141-47ce-875b-9f26892f94c5",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "best app highly recommend..",
+   "title": ""
+  },
   "gp_ba083703-4e46-4d5e-b6fc-eedc0c142163": {
    "app": "Altametrics Inventory Pro",
    "author": "Jarrell Kayla",
@@ -23785,7 +23795,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-11-28T09:05:01Z",
+   "last_success": "2026-11-29T08:59:38Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23797,7 +23807,7 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-11-28T09:05:02Z",
+   "last_success": "2026-11-29T08:59:39Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23809,7 +23819,7 @@
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-11-28T09:05:05Z",
+   "last_success": "2026-11-29T08:59:39Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23821,12 +23831,12 @@
   "App Store · Altametrics Schedules": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-11-28T09:05:00Z",
+   "last_success": "2026-11-29T08:59:37Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.69,
-    "total_ratings": 18595,
+    "total_ratings": 18602,
     "total_reviews": null
    }
   },
@@ -23886,7 +23896,7 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 277,
-   "last_success": "2026-11-28T09:05:01Z",
+   "last_success": "2026-11-29T08:59:38Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23897,20 +23907,20 @@
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 145,
-   "last_success": "2026-11-28T09:05:02Z",
+   "fetched": 146,
+   "last_success": "2026-11-29T08:59:38Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.79,
-    "total_ratings": 1001,
+    "total_ratings": 1002,
     "total_reviews": 102
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 88,
-   "last_success": "2026-11-28T09:05:05Z",
+   "last_success": "2026-11-29T08:59:39Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23922,12 +23932,12 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-11-28T09:05:00Z",
+   "last_success": "2026-11-29T08:59:37Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.76,
-    "total_ratings": 8398,
+    "total_ratings": 8405,
     "total_reviews": 746
    }
   },
