@@ -1290,6 +1290,16 @@
    "text": "I have no choice and have to use this app for work but canr even get in. we switched to a franchise months ago and I cannot get in I try to login with my email and then they send me a code I put the code in they tell me that they will contact me shortly they never do. these people do not care about you at all and all you do is get ignored i hate this app.",
    "title": ""
   },
+  "gp_21066c76-252a-47ba-9278-b944118af35a": {
+   "app": "Altametrics DAR",
+   "author": "Sajjad Khan",
+   "date": "2026-12-03",
+   "id": "gp_21066c76-252a-47ba-9278-b944118af35a",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Great app with a clean interface and easy navigation. Very useful for managing daily tasks efficiently.",
+   "title": ""
+  },
   "gp_2117152f-e0fb-4d9d-a127-2efadab0c305": {
    "app": "Altametrics Clock",
    "author": "Study FSc Biology with Faisal Nawaz",
@@ -5772,7 +5782,7 @@
   },
   "gp_a7862631-b1ab-4f0c-b372-d19bbaefd626": {
    "app": "Altametrics DAR",
-   "author": "Benton Knox",
+   "author": "A Google user",
    "date": "2025-11-19",
    "id": "gp_a7862631-b1ab-4f0c-b372-d19bbaefd626",
    "platform": "Google Play",
@@ -23914,8 +23924,8 @@
  "status": {
   "App Store · Altametrics Clock": {
    "error": "",
-   "fetched": 400,
-   "last_success": "2026-12-04T16:02:35Z",
+   "fetched": 487,
+   "last_success": "2026-12-04T16:29:41Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23927,7 +23937,7 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 181,
-   "last_success": "2026-12-04T16:02:37Z",
+   "last_success": "2026-12-04T16:29:43Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23939,7 +23949,7 @@
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 134,
-   "last_success": "2026-12-04T16:02:39Z",
+   "last_success": "2026-12-04T16:29:44Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23951,7 +23961,7 @@
   "App Store · Altametrics Schedules": {
    "error": "",
    "fetched": 442,
-   "last_success": "2026-12-04T16:02:33Z",
+   "last_success": "2026-12-04T16:29:39Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23964,7 +23974,7 @@
    "error": "",
    "fetched": 5,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-04T16:02:10Z",
+   "last_success": "2026-12-04T16:29:17Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -23977,7 +23987,7 @@
    "error": "",
    "fetched": 53,
    "last_attempt": "2026-10-14T12:32:15Z",
-   "last_success": "2026-12-04T16:02:10Z",
+   "last_success": "2026-12-04T16:29:17Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -23991,7 +24001,7 @@
   "G2": {
    "error": "",
    "fetched": 10,
-   "last_success": "2026-12-04T16:02:10Z",
+   "last_success": "2026-12-04T16:29:17Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -24004,7 +24014,7 @@
    "error": "",
    "fetched": 5,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-04T16:02:10Z",
+   "last_success": "2026-12-04T16:29:17Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -24016,7 +24026,7 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 277,
-   "last_success": "2026-12-04T16:02:33Z",
+   "last_success": "2026-12-04T16:29:40Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24027,20 +24037,20 @@
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 152,
-   "last_success": "2026-12-04T16:02:36Z",
+   "fetched": 153,
+   "last_success": "2026-12-04T16:29:42Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.81,
-    "total_ratings": 1010,
+    "total_ratings": 1011,
     "total_reviews": 109
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-04T16:02:37Z",
+   "last_success": "2026-12-04T16:29:43Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24052,7 +24062,7 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-04T16:02:30Z",
+   "last_success": "2026-12-04T16:29:38Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24064,7 +24074,7 @@
   "Indeed": {
    "error": "",
    "fetched": 20,
-   "last_success": "2026-12-04T16:02:10Z",
+   "last_success": "2026-12-04T16:29:17Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -24077,7 +24087,7 @@
    "error": "",
    "fetched": 25,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-04T16:02:10Z",
+   "last_success": "2026-12-04T16:29:17Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -24090,7 +24100,7 @@
    "error": "",
    "fetched": 0,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-04T16:02:10Z",
+   "last_success": "2026-12-04T16:29:17Z",
    "ok": true,
    "source": "laptop",
    "summary": {
