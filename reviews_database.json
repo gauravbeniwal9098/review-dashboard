@@ -4292,7 +4292,7 @@
   },
   "gp_7e359420-1e42-479d-a831-d585674dd5b6": {
    "app": "Altametrics DAR",
-   "author": "Areeba Fatima",
+   "author": "Emma Jane",
    "date": "2026-11-04",
    "id": "gp_7e359420-1e42-479d-a831-d585674dd5b6",
    "platform": "Google Play",
@@ -23925,7 +23925,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-05T09:26:22Z",
+   "last_success": "2026-12-06T09:06:21Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23937,7 +23937,7 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-05T09:26:22Z",
+   "last_success": "2026-12-06T09:06:21Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23949,7 +23949,7 @@
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-05T09:26:23Z",
+   "last_success": "2026-12-06T09:06:22Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23960,13 +23960,13 @@
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 50,
-   "last_success": "2026-12-05T09:26:21Z",
+   "fetched": 0,
+   "last_success": "2026-12-06T09:06:20Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.69,
-    "total_ratings": 18716,
+    "total_ratings": 18733,
     "total_reviews": null
    }
   },
@@ -24026,7 +24026,7 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 277,
-   "last_success": "2026-12-05T09:26:22Z",
+   "last_success": "2026-12-06T09:06:21Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24038,19 +24038,19 @@
   "Google Play · Altametrics DAR": {
    "error": "",
    "fetched": 148,
-   "last_success": "2026-12-05T09:26:22Z",
+   "last_success": "2026-12-06T09:06:21Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.79,
     "total_ratings": 1006,
-    "total_reviews": 104
+    "total_reviews": 105
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-05T09:26:23Z",
+   "last_success": "2026-12-06T09:06:22Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24062,12 +24062,12 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-05T09:26:20Z",
+   "last_success": "2026-12-06T09:06:20Z",
    "ok": true,
    "source": "auto",
    "summary": {
-    "rating": 4.78,
-    "total_ratings": 8430,
+    "rating": 4.77,
+    "total_ratings": 8435,
     "total_reviews": 746
    }
   },
