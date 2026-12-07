@@ -240,6 +240,16 @@
    "text": "absolutely terrible software",
    "title": ""
   },
+  "gp_070784cb-ac78-445b-9cea-3c8d80b3ca78": {
+   "app": "Altametrics DAR",
+   "author": "Jemss Leo",
+   "date": "2026-12-06",
+   "id": "gp_070784cb-ac78-445b-9cea-3c8d80b3ca78",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Excellent dashboard app - clean, fast and easy to use",
+   "title": ""
+  },
   "gp_071d2e0b-6b2f-44ed-960c-159f07a11650": {
    "app": "Altametrics Clock",
    "author": "Ziddi Kuri",
@@ -248,6 +258,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "The app's interface is clean and easy to navigate, making it simple to explore and understand the metrics.🏏",
+   "title": ""
+  },
+  "gp_0784d007-eb0c-40fe-a405-138ef5cd8281": {
+   "app": "Altametrics DAR",
+   "author": "Dressify K",
+   "date": "2026-12-06",
+   "id": "gp_0784d007-eb0c-40fe-a405-138ef5cd8281",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "altametrics dar is best for performance labor .",
    "title": ""
   },
   "gp_07a04c95-7746-43c5-995d-973c77d503a3": {
@@ -5618,6 +5638,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "Altametrics Inventory pro has proven be a reliable companion for managers. The chitchat feature facilitate easy communication with the team. A solid 4-star app for efficient and effective managerial control..",
+   "title": ""
+  },
+  "gp_9ffa7551-6f1f-47f6-ac9c-90c549541e23": {
+   "app": "Altametrics DAR",
+   "author": "Reena joy",
+   "date": "2026-12-06",
+   "id": "gp_9ffa7551-6f1f-47f6-ac9c-90c549541e23",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "this is a wonderful app check in",
    "title": ""
   },
   "gp_9ffdb620-c115-47a1-83c4-1d511e8d6858": {
@@ -23925,7 +23955,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-06T09:06:21Z",
+   "last_success": "2026-12-07T10:08:26Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23937,19 +23967,19 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-06T09:06:21Z",
+   "last_success": "2026-12-07T10:08:26Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.8,
-    "total_ratings": 4102,
+    "total_ratings": 4103,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-06T09:06:22Z",
+   "last_success": "2026-12-07T10:08:27Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -23961,12 +23991,12 @@
   "App Store · Altametrics Schedules": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-06T09:06:20Z",
+   "last_success": "2026-12-07T10:08:25Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.69,
-    "total_ratings": 18733,
+    "total_ratings": 18747,
     "total_reviews": null
    }
   },
@@ -24026,7 +24056,7 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 277,
-   "last_success": "2026-12-06T09:06:21Z",
+   "last_success": "2026-12-07T10:08:25Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24037,20 +24067,20 @@
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 148,
-   "last_success": "2026-12-06T09:06:21Z",
+   "fetched": 149,
+   "last_success": "2026-12-07T10:08:26Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.79,
-    "total_ratings": 1006,
+    "total_ratings": 1008,
     "total_reviews": 105
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-06T09:06:22Z",
+   "last_success": "2026-12-07T10:08:26Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24062,12 +24092,12 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-06T09:06:20Z",
+   "last_success": "2026-12-07T10:08:25Z",
    "ok": true,
    "source": "auto",
    "summary": {
-    "rating": 4.77,
-    "total_ratings": 8435,
+    "rating": 4.78,
+    "total_ratings": 8437,
     "total_reviews": 746
    }
   },
