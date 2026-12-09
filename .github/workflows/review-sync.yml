@@ -10,6 +10,8 @@ on:
       - "web_status.json"
       - "manual_reviews.csv"
       - "manual_downloads.csv"
+      - "downloads.xlsx"
+      - "downloads_uploads/**"
       - "reviews_*.csv"
       - "review_uploads/**"
 
