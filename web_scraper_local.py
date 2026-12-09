@@ -636,6 +636,10 @@ def git_push():
         return r
 
     git("add", OUT_CSV, STATUS_FILE)
+    # Laptop par bhari downloads sheet aur review files bhi saath mein bhej do
+    for extra in ("downloads_uploads", "downloads.xlsx", "manual_downloads.csv", "manual_reviews.csv", "review_uploads"):
+        if os.path.exists(extra):
+            git("add", extra)
     if git("diff", "--cached", "--quiet").returncode == 0:
         print("  Koi naya change nahi")
         return
