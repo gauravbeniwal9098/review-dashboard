@@ -1,4 +1,5 @@
 {
+ "download_periods": [],
  "downloads": {
   "Google Play · Altametrics Clock": {
    "2026-12-09": 79853
@@ -4143,6 +4144,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "Zip Clock is a simple and convenient app for managing work schedules and employee time tracking. The interface is easy to understand, and clocking in and out feels quick and straightforward. It makes keeping track of work hours more organized and convenient for everyday use.",
+   "title": ""
+  },
+  "gp_7773ec5a-2d6e-44e6-8de9-8cb5e19ba78a": {
+   "app": "Altametrics DAR",
+   "author": "Ireland K",
+   "date": "2026-12-08",
+   "id": "gp_7773ec5a-2d6e-44e6-8de9-8cb5e19ba78a",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Excellent App for the buisness purpose, the people who want or store data. Highly recommended for those. Simple interface and Easy to use.",
    "title": ""
   },
   "gp_781016a2-b26b-4cd4-aaba-06d4d20c07a0": {
@@ -25530,7 +25541,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-09T10:01:34Z",
+   "last_success": "2026-12-09T10:49:52Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25542,7 +25553,7 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-09T10:01:34Z",
+   "last_success": "2026-12-09T10:49:52Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25553,8 +25564,8 @@
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
-   "fetched": 0,
-   "last_success": "2026-12-09T10:01:35Z",
+   "fetched": 50,
+   "last_success": "2026-12-09T10:49:53Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25565,8 +25576,8 @@
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 0,
-   "last_success": "2026-12-09T10:01:33Z",
+   "fetched": 50,
+   "last_success": "2026-12-09T10:49:51Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25631,7 +25642,7 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 276,
-   "last_success": "2026-12-09T10:01:34Z",
+   "last_success": "2026-12-09T10:49:51Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25645,8 +25656,8 @@
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 153,
-   "last_success": "2026-12-09T10:01:34Z",
+   "fetched": 154,
+   "last_success": "2026-12-09T10:49:52Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25654,14 +25665,14 @@
     "min_installs": 50000,
     "rating": 4.79,
     "real_installs": 80374,
-    "total_ratings": 1012,
+    "total_ratings": 1013,
     "total_reviews": 111
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-09T10:01:35Z",
+   "last_success": "2026-12-09T10:49:52Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25676,7 +25687,7 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-09T10:01:33Z",
+   "last_success": "2026-12-09T10:49:51Z",
    "ok": true,
    "source": "auto",
    "summary": {
