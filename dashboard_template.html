@@ -49,7 +49,7 @@
 
   .board{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 22px 10px}
   .group h2{font-size:14px;font-weight:600;color:var(--muted);margin:18px 0 4px}
-  .row{display:grid;grid-template-columns:minmax(150px,1.3fr) 64px minmax(110px,2fr) minmax(130px,1.2fr) 74px;
+  .row{display:grid;grid-template-columns:minmax(150px,1.3fr) 64px minmax(100px,2fr) minmax(130px,1.2fr) 92px 74px;
     align-items:center;gap:16px;padding:12px 8px;margin:0 -8px;width:calc(100% + 16px);
     border:0;border-top:1px solid var(--line);border-radius:10px;background:none;text-align:left;cursor:pointer}
   .group .row:first-of-type{border-top:0}
@@ -65,11 +65,32 @@
   .meta{color:var(--muted);font-size:13px;line-height:1.35}
   .meta .bad{color:var(--alert)}
   .new{justify-self:end;text-align:right;font-size:13px;color:var(--muted)}
+  .dlc{justify-self:end;text-align:right;font-size:13px;color:var(--muted);line-height:1.3}
+  .dlc b{display:block;font-size:20px;color:var(--good)}
+  .dlc.zero b,.dlc.none b{color:var(--muted);font-weight:500}
+  .group-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .group-head .tot{font-size:14px;color:var(--muted)}
+  .group-head .tot b{color:var(--ink)}
   .new b{display:block;font-size:20px;color:var(--ink)}
   .new.zero b{color:var(--muted);font-weight:500}
   .health{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--good);margin-right:6px;vertical-align:1px}
   .health.bad{background:var(--alert)}
 
+  .dl{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 22px 12px;margin-top:28px}
+  .dl-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:16px 0 6px}
+  .dl-head h2{font-size:22px;margin:0;font-weight:700}
+  .dl-head .meta{font-size:14px}
+  .dl-cols,.dl-row{display:grid;grid-template-columns:minmax(140px,1.2fr) repeat(3,minmax(110px,1fr));gap:16px;align-items:baseline}
+  .dl-cols{font-size:13px;color:var(--muted);padding:8px 0 6px;border-bottom:1px solid var(--line)}
+  .dl-cols span:not(:first-child),.dl-row > :not(:first-child){text-align:right}
+  .dl-row{padding:12px 0;border-top:1px solid var(--line)}
+  .dl-row:first-of-type{border-top:0}
+  .dl-row.total{border-top:2px solid var(--line);font-weight:700}
+  .dl-big{font-size:20px;font-weight:700;display:block}
+  .dl-sub{font-size:13px;color:var(--muted);display:block}
+  .dl-gain{color:var(--good)}
+  .dl-note{font-size:13px;color:var(--muted);margin:12px 0 0;max-width:80ch}
+  .dl-note.bad{color:var(--alert)}
   .feedhead{display:flex;justify-content:space-between;align-items:baseline;margin:40px 0 12px;gap:12px;flex-wrap:wrap}
   .feedhead h2{font-size:22px;margin:0;font-weight:700}
   .feedhead .meta{font-size:14px}
@@ -90,10 +111,15 @@
   .loadmore{display:block;margin:16px auto 0;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 20px;cursor:pointer;font-weight:500}
 
   @media (max-width:720px){
-    .row{grid-template-columns:1fr auto;grid-template-areas:"src new" "rating rating" "bar bar" "meta meta";gap:6px 12px}
-    .row .src{grid-area:src}.row .new{grid-area:new}.row .rating{grid-area:rating}
+    .row{grid-template-columns:1fr auto auto;grid-template-areas:"src dlc new" "rating rating rating" "bar bar bar" "meta meta meta";gap:6px 14px}
+    .row .src{grid-area:src}.row .new{grid-area:new}.row .dlc{grid-area:dlc}.row .rating{grid-area:rating}
     .row .bar{grid-area:bar}.row .meta{grid-area:meta}
-    .board,.item{padding-left:16px;padding-right:16px}
+    .board,.item,.dl{padding-left:16px;padding-right:16px}
+    .dl-cols{display:none}
+    .dl-row{grid-template-columns:1fr 1fr;gap:4px 12px}
+    .dl-row > :first-child{grid-column:1 / -1}
+    .dl-row > :not(:first-child){text-align:left}
+    .dl-row > [data-label]::before{content:attr(data-label);display:block;font-size:12px;color:var(--muted);font-weight:400}
   }
   @media (prefers-reduced-motion:no-preference){ .bar i{transition:width .6s ease} }
 </style>
@@ -112,6 +138,7 @@
 
   <div class="controls">
     <div class="seg" role="group" aria-label="Date range">
+      <button data-days="week" aria-pressed="false">Last week</button>
       <button data-days="7" aria-pressed="false">7 days</button>
       <button data-days="30" aria-pressed="true">30 days</button>
       <button data-days="90" aria-pressed="false">90 days</button>
@@ -137,7 +164,7 @@
 const DATA = __REVIEW_DATA__;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const iso = d => d.toISOString().slice(0,10);
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const fmtDate = s => s ? new Date(s + "T00:00:00").toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"}) : "";
 const hasRating = r => r.rating != null && r.rating !== "";
 const keyOf = r => r.app ? `${r.platform} · ${r.app}` : r.platform;
@@ -180,7 +207,7 @@ function renderHero(){
   const list = DATA.reviews.filter(inRange);
   const a = avg(list);
   const days = document.querySelector('.seg [aria-pressed="true"]')?.dataset.days;
-  const span = days === "0" ? "in total" : days ? `in the last ${days} days` : "in this period";
+  const span = days === "0" ? "in total" : days === "week" ? `last week (${fmtDate(state.from)} to ${fmtDate(state.to)})` : days ? `in the last ${days} days` : "in this period";
   const avgTxt = a ? `, averaging ${a.toFixed(1)} <span class="star">★</span>` : "";
   $("headline").innerHTML = days === "0"
     ? `${list.length.toLocaleString()} reviews collected so far${avgTxt}`
@@ -195,11 +222,39 @@ function renderHero(){
     : `All ${sources.length} sources updated normally.`;
 }
 
+// Downloads for one store row: exact account data, else weekly manual entry, else Google's estimate
+function dlFor(s){
+  if (!s.app || (s.platform !== "App Store" && s.platform !== "Google Play")) return {val: null, web: true};
+  const x = exactInRange(s.key);
+  if (x) return {val: x.downloads, note: "Exact, from the store console"};
+  const m = manualInRange(s.app, s.platform);
+  if (m && m.months) return {val: m.sum, note: `Added by hand: ${m.months === 1 ? "1 week" : m.months + " weeks"}, ${fmtDate(m.first)} to ${fmtDate(m.last)}`};
+  if (s.platform === "Google Play"){
+    const g = playGain(s.key);
+    if (g && !g.single) return {val: g.gain, approx: true, note: "Estimate from Google's public install count, which updates every few days"};
+  }
+  return {val: null, note: s.platform === "App Store" ? "Add weekly from Trends → Units" : "Not added for this period"};
+}
+function dlCell(s){
+  const d = dlFor(s);
+  if (d.web) return `<span class="dlc"></span>`;
+  if (d.val == null) return `<span class="dlc none" title="${esc(d.note)}"><b class="num">–</b>downloads</span>`;
+  return `<span class="dlc${d.val ? "" : " zero"}" title="${esc(d.note)}"><b class="num">${d.approx ? "≈ " : ""}${fmtN(d.val)}</b>downloads</span>`;
+}
+
 function renderBoard(){
   $("board").innerHTML = GROUPS.map((g, gi) => {
     const items = sources.filter(s => groupOf(s.platform) === gi);
     if (!items.length) return "";
-    return `<div class="group"><h2>${g.name}</h2>${items.map(s => {
+    let head = `<h2>${g.name}</h2>`;
+    if (gi === 0){
+      const ds = items.map(dlFor).filter(d => d.val != null);
+      if (ds.length){
+        const total = ds.reduce((a, d) => a + d.val, 0), approx = ds.some(d => d.approx);
+        head = `<div class="group-head"><h2>${g.name}</h2><span class="tot"><b class="num">${approx ? "≈ " : ""}${fmtN(total)}</b> downloads in this period</span></div>`;
+      }
+    }
+    return `<div class="group">${head}${items.map(s => {
       const st = DATA.status[s.key] || {}, sum = st.summary || {}, h = health(st);
       const all = DATA.reviews.filter(r => keyOf(r) === s.key);
       const n = all.filter(inRange).length;
@@ -223,7 +278,8 @@ function renderBoard(){
       return `<button class="row" data-key="${esc(s.key)}" aria-pressed="${state.source === s.key}">
         <span class="src">${name}</span>${rating}${bar}
         <span class="meta"><span class="health${h.ok ? "" : " bad"}"></span>${esc(meta)}${h.ok ? "" : `<br><span class="bad">${esc(h.text)}</span>`}</span>
-        <span class="new${n ? "" : " zero"}"><b class="num">${n}</b>new</span>
+        ${dlCell(s)}
+        <span class="new${n ? "" : " zero"}"><b class="num">${n}</b>new reviews</span>
       </button>`;
     }).join("")}</div>`;
   }).join("");
@@ -273,16 +329,59 @@ function renderFeed(){
   lm.textContent = `Show ${Math.min(50, list.length - state.shown)} more`;
 }
 
+const fmtN = n => Number(n).toLocaleString();
+function playGain(key){
+  const h = (DATA.downloads || {})[key] || {};
+  const dates = Object.keys(h).sort();
+  if (!dates.length) return null;
+  const to = state.to || dates[dates.length - 1];
+  const upTo = dates.filter(d => d <= to);
+  if (!upTo.length) return null;
+  const end = upTo[upTo.length - 1];
+  const before = state.from ? dates.filter(d => d < state.from) : [];
+  const startDate = before.length ? before[before.length - 1] : dates[0];
+  return {gain: h[end] - h[startDate], since: before.length ? null : startDate, single: startDate === end};
+}
+function manualInRange(app, store){
+  const rows = (DATA.downloads_manual || []).filter(r => r.app === app && r.store.toLowerCase().replace(/\s/g, "") === store.toLowerCase().replace(/\s/g, ""));
+  if (!rows.length) return null;
+  // Sirf woh weeks jo is period ke andar poore aate hain
+  const inR = rows.filter(r => (!state.from || r.start >= state.from) && (!state.to || r.end <= state.to));
+  return {sum: inR.reduce((a, r) => a + r.downloads, 0), months: inR.length,
+          first: inR.map(r => r.start).sort()[0], last: inR.map(r => r.end).sort().pop()};
+}
+// Exact daily numbers from the developer accounts (App Store Connect / Play Console)
+function exactInRange(key){
+  const h = (DATA.store_daily || {})[key];
+  if (!h) return null;
+  const days = Object.keys(h).sort();
+  if (!days.length) return null;
+  const inR = days.filter(d => (!state.from || d >= state.from) && (!state.to || d <= state.to));
+  const sum = f => inR.reduce((a, d) => a + (h[d][f] || 0), 0);
+  return {downloads: sum("downloads"), redownloads: sum("redownloads"), upTo: days[days.length - 1],
+          firstDay: days[0], allTime: days.reduce((a, d) => a + (h[d].downloads || 0), 0)};
+}
+function cell(label, big, sub, cls){
+  return `<span data-label="${label}">${big != null ? `<span class="dl-big num${cls ? " " + cls : ""}">${big}</span>` : ""}${sub ? `<span class="dl-sub">${sub}</span>` : ""}</span>`;
+}
 function render(){ renderHero(); renderBoard(); renderFeed(); }
 
 function setPreset(days){
   const today = new Date();
+  if (days === "week"){
+    // Pichhla poora hafta, Monday se Sunday
+    const dow = (today.getDay() + 6) % 7;
+    const mon = new Date(today); mon.setDate(today.getDate() - dow - 7);
+    const sun = new Date(mon); sun.setDate(mon.getDate() + 6);
+    state.from = iso(mon); state.to = iso(sun);
+    $("from").value = state.from; $("to").value = state.to; return;
+  }
   state.to = iso(today); state.from = days ? iso(new Date(today - days * 864e5)) : "";
   $("from").value = state.from; $("to").value = state.to;
 }
 document.querySelectorAll(".seg button").forEach(b => b.onclick = () => {
   document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", "false"));
-  b.setAttribute("aria-pressed", "true"); setPreset(Number(b.dataset.days)); state.shown = 50; render();
+  b.setAttribute("aria-pressed", "true"); setPreset(b.dataset.days === "week" ? "week" : Number(b.dataset.days)); state.shown = 50; render();
 });
 ["from", "to"].forEach(id => $(id).onchange = () => {
   document.querySelectorAll(".seg button").forEach(x => x.setAttribute("aria-pressed", "false"));
