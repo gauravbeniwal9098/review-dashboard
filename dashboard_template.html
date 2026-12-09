@@ -228,7 +228,7 @@ function dlFor(s){
   const x = exactInRange(s.key);
   if (x) return {val: x.downloads, note: "Exact, from the store console"};
   const m = manualInRange(s.app, s.platform);
-  if (m && m.months) return {val: m.sum, note: `Added by hand: ${m.months === 1 ? "1 week" : m.months + " weeks"}, ${fmtDate(m.first)} to ${fmtDate(m.last)}`};
+  if (m && m.months) return {val: m.sum, note: `From your download files: ${fmtDate(m.first)} to ${fmtDate(m.last)}`};
   if (s.platform === "Google Play"){
     const g = playGain(s.key);
     if (g && !g.single) return {val: g.gain, approx: true, note: "Estimate from Google's public install count, which updates every few days"};
