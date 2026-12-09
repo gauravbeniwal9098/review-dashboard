@@ -25530,7 +25530,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-09T09:49:25Z",
+   "last_success": "2026-12-09T10:01:34Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25542,7 +25542,7 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-09T09:49:25Z",
+   "last_success": "2026-12-09T10:01:34Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25553,8 +25553,8 @@
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
-   "fetched": 50,
-   "last_success": "2026-12-09T09:49:26Z",
+   "fetched": 0,
+   "last_success": "2026-12-09T10:01:35Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25566,7 +25566,7 @@
   "App Store · Altametrics Schedules": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-09T09:49:24Z",
+   "last_success": "2026-12-09T10:01:33Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25579,7 +25579,7 @@
    "error": "",
    "fetched": 5,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-04T16:29:17Z",
+   "last_success": "2026-12-09T10:01:18Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -25592,7 +25592,7 @@
    "error": "",
    "fetched": 53,
    "last_attempt": "2026-10-14T12:32:15Z",
-   "last_success": "2026-12-04T16:29:17Z",
+   "last_success": "2026-12-09T10:01:18Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -25606,7 +25606,7 @@
   "G2": {
    "error": "",
    "fetched": 10,
-   "last_success": "2026-12-04T16:29:17Z",
+   "last_success": "2026-12-09T10:01:18Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -25619,11 +25619,11 @@
    "error": "",
    "fetched": 5,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-04T16:29:17Z",
+   "last_success": "2026-12-09T10:01:18Z",
    "ok": true,
    "source": "laptop",
    "summary": {
-    "rating": 4.6,
+    "rating": 4.7,
     "total_ratings": null,
     "total_reviews": 316
    }
@@ -25631,7 +25631,7 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 276,
-   "last_success": "2026-12-09T09:49:24Z",
+   "last_success": "2026-12-09T10:01:34Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25646,7 +25646,7 @@
   "Google Play · Altametrics DAR": {
    "error": "",
    "fetched": 153,
-   "last_success": "2026-12-09T09:49:25Z",
+   "last_success": "2026-12-09T10:01:34Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25661,7 +25661,7 @@
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-09T09:49:26Z",
+   "last_success": "2026-12-09T10:01:35Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25676,7 +25676,7 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-09T09:49:24Z",
+   "last_success": "2026-12-09T10:01:33Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -25691,7 +25691,7 @@
   "Indeed": {
    "error": "",
    "fetched": 20,
-   "last_success": "2026-12-04T16:29:17Z",
+   "last_success": "2026-12-09T10:01:18Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -25704,7 +25704,7 @@
    "error": "",
    "fetched": 25,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-04T16:29:17Z",
+   "last_success": "2026-12-09T10:01:18Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -25717,7 +25717,7 @@
    "error": "",
    "fetched": 0,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-04T16:29:17Z",
+   "last_success": "2026-12-09T10:01:18Z",
    "ok": true,
    "source": "laptop",
    "summary": {
