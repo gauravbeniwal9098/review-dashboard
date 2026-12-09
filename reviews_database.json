@@ -1,4 +1,19 @@
 {
+ "downloads": {
+  "Google Play · Altametrics Clock": {
+   "2026-12-09": 79853
+  },
+  "Google Play · Altametrics DAR": {
+   "2026-12-09": 80374
+  },
+  "Google Play · Altametrics Inventory Pro": {
+   "2026-12-09": 39250
+  },
+  "Google Play · Altametrics Schedules": {
+   "2026-12-09": 482717
+  }
+ },
+ "downloads_status": {},
  "reviews": {
   "gp_000097b6-022e-4671-9f87-3720486a1441": {
    "app": "Altametrics Inventory Pro",
@@ -22530,6 +22545,16 @@
    "text": "Pros: Good exposure to real-world software projects, especially in the restaurant technology space. | Cons: Some projects can move slowly because of internal processes and approvals.",
    "title": "Valuable experience in restaurant tech"
   },
+  "m_03925cfd66c2e3ef": {
+   "app": "",
+   "author": "Mohit S.",
+   "date": "2024-02-15",
+   "id": "m_03925cfd66c2e3ef",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: This software has streamlined the process of managing appointments, tasks, and resources, helping our business save time, and enhanced productivity. | Cons: Once, there was an outage that caused the scheduling procedure to be interrupted, but that never occurred again.",
+   "title": "Best Software with Reporting and Analytics Features"
+  },
   "m_0447522cf6bcc0c5": {
    "app": "",
    "author": "Trupen P.",
@@ -22550,11 +22575,51 @@
    "text": "Working at Altametrics as a Client Support Executive has been a valuable experience for me, especially in terms of professional growth and industry exposure. The role gives hands-on experience working with clients and understanding real-world business needs, particularly in the restaurant and retail technology space.",
    "title": "Productive Workplace with a Strong Learning Curve"
   },
+  "m_06597f23af71ab3a": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-10-12",
+   "id": "m_06597f23af71ab3a",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Learning new things, solving problems, and seeing my work make a difference keep me motivated. It also feels good when the team works together to get things done.",
+   "title": "[Outlook · Positive] What makes you most happy at work?"
+  },
   "m_0a8614bddac3524a": {
    "app": "",
    "author": "Product Dept",
    "date": "2026-11-04",
    "id": "m_0a8614bddac3524a",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The interview process was smooth and straightforward. The interviewers were friendly, and the conversation felt comfortable rather than stressful.",
+   "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
+  "m_0abfe9b87b9ba63f": {
+   "app": "",
+   "author": "Hari G.",
+   "date": "2024-02-29",
+   "id": "m_0abfe9b87b9ba63f",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: This app simplifies punch management for managers. Real-time labor alerts and the ability to view Clocked In employees are great features. | Cons: There's room for improvement in the user interface",
+   "title": "Efficient Punch Management!"
+  },
+  "m_0b5e12ff643ecc01": {
+   "app": "",
+   "author": "Tina D.",
+   "date": "2026-04-25",
+   "id": "m_0b5e12ff643ecc01",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "Altametrics offers a seamless implementation process with well-identified milestones. The go-live time is reasonable, and the user adoption rate is high because of the simplicity of the system. The accuracy of labor forecasting increases substantially with the continued use of the system. Some users need training to effectively use the sophisticated forecasting functionality. Altametrics allows more accurate forecasting of labor and food demand, thus eliminating last-minute changes in labor and food shortages, and also improving the predictability of costs.",
+   "title": "Seamless Implementation and Simple Adoption with Accurate Labor Forecasting"
+  },
+  "m_0b60cb2eb035a1a0": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-11-04",
+   "id": "m_0b60cb2eb035a1a0",
    "platform": "Comparably",
    "rating": null,
    "text": "The interview process was smooth and straightforward. The interviewers were friendly, and the conversation felt comfortable rather than stressful.",
@@ -22569,6 +22634,16 @@
    "rating": null,
    "text": "Products are old and antiquated",
    "title": "[Outlook · Constructive] What's going wrong and how can it be improved?"
+  },
+  "m_0c218bbdd80116be": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-08-05",
+   "id": "m_0c218bbdd80116be",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The leadership team focuses on business growth while also supporting employees and creating a collaborative work environment.",
+   "title": "[Leadership · Positive] What do you like best about the leadership team?"
   },
   "m_0c2209e8f248f42e": {
    "app": "",
@@ -22589,6 +22664,26 @@
    "rating": null,
    "text": "Learning new things, solving problems, and seeing my work make a difference keep me motivated. It also feels good when the team works together to get things done.",
    "title": "[Outlook · Positive] What makes you most happy at work?"
+  },
+  "m_105e0f603f528f4e": {
+   "app": "",
+   "author": "Java Software Engineer, Costa Mesa, CA",
+   "date": "2026-04-21",
+   "id": "m_105e0f603f528f4e",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "What is the best part of working at the company? The role gave me good exposure to backend development, including APIs and real-world applications that are actively used, which helped me improve my technical skills. What is the most stressful part about working at the company? The most stressful part would probably be during release cycles or when deadlines are tight, as things can move quickly and priorities may shift.",
+   "title": "A positive and rewarding experience that helped me grow as a backend developer while working on real-world systems with a supportive team."
+  },
+  "m_108a7c851b023e8d": {
+   "app": "",
+   "author": "Mike L.",
+   "date": "2026-04-26",
+   "id": "m_108a7c851b023e8d",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "The system's ability to integrate with other restaurant systems makes it easier to connect with the existing restaurant systems. Managers use it on a daily basis for labor management and forecasting, thus encouraging regular user adoption in the regions. The system's interface is not flexible enough for ad-hoc enterprise reporting. Altametrics offers enterprise-wide labor and food forecasting, allowing the enterprise to monitor labor and food performance trends and proactively manage costs for hundreds of locations.",
+   "title": "Seamless Restaurant System Integration for Daily Labor Management and Forecasting"
   },
   "m_117df50ee029eebd": {
    "app": "",
@@ -22620,6 +22715,26 @@
    "text": "The quality of the Altametrics really made the work process and management too easy and best for manage all employees and staff data at one place and also multiple order management and stock management gives better services. Not have any personal dislike about their services, because all the experience with Altametrics was so smooth. We are looking something that make our work more easy and effortless and here Altametrics gives reliability with multiple integration that make them my favorite choice.",
    "title": "Altametrics Makes Employee, Order, and Stock Management Effortless"
   },
+  "m_14da5d3695649bcf": {
+   "app": "",
+   "author": "Ambrecia M.",
+   "date": "2023-07-23",
+   "id": "m_14da5d3695649bcf",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Pros: I love the time clock feature and time request off because I can instead of speaking it out of my mouth what days I want off I can go through the app to do it. | Cons: The updates I really hate that it needs a two step authentication for it.",
+   "title": "Best time clock app"
+  },
+  "m_182c35da09249b21": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-08-05",
+   "id": "m_182c35da09249b21",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "There is a good balance between being focused on delivering results and maintaining a comfortable work environment where employees feel valued and respected.",
+   "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
+  },
   "m_1a314239a0cb5d49": {
    "app": "",
    "author": "IT Dept",
@@ -22639,6 +22754,16 @@
    "rating": 5.0,
    "text": "Pros: Managing our store has never been smoother. The manager features like approving shifts, managing punches, and real-time labor alerts are invaluable. Crew members appreciate the ease of offering and swapping shifts, syncing schedules to their calendars, and the efficient ChitChat feature. Five stars without a doubt! | Cons: Potential for further user interface enhancement.",
    "title": "Exceptional app for streamlined scheduling."
+  },
+  "m_1ac75fd0db6f2001": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-10-12",
+   "id": "m_1ac75fd0db6f2001",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The work environment gives you a chance to learn and improve your skills. People can share ideas, take responsibility for their work, and gain experience along the way.",
+   "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
   },
   "m_1b15b24260a65b19": {
    "app": "",
@@ -22660,6 +22785,16 @@
    "text": "Comments: $undefined | Pros: The app's manager features are robust, covering everything from shift approvals to real-time labor alerts. Crew members enjoy the easy-to-use interface for scheduling, chatting, and syncing. | Cons: So far this tool delivers great performance hence no downside to highlight.",
    "title": "Exceptional scheduling powerhouse!"
   },
+  "m_1d291d33769a380b": {
+   "app": "",
+   "author": "Laureine Claire N.",
+   "date": "2023-09-12",
+   "id": "m_1d291d33769a380b",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Comments: $undefined | Pros: La gestion des stocks et des commandes sur Altametrics est le meilleur que nous avons utilisé jusqu'ici | Cons: L'accès mobile sur Altametrics doit être améliorée",
+   "title": "Meilleur système de gestion de stock"
+  },
   "m_1fa242ab3e5e7cb9": {
    "app": "",
    "author": "Engineering Dept",
@@ -22669,6 +22804,36 @@
    "rating": null,
    "text": "Getting to solve different problems and seeing the work I’ve done actually make it into the product. I also enjoy working with the team and learning something new along the wa",
    "title": "[Outlook · Positive] What makes you most happy at work?"
+  },
+  "m_1fefc963fd8d3bff": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-07-16",
+   "id": "m_1fefc963fd8d3bff",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Team members are supportive, and there are plenty of opportunities to learn new technologies and develop professionally.",
+   "title": "[Team · Positive] What are some of the best things about your team?"
+  },
+  "m_235dd7d3e91a9e6b": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-11-04",
+   "id": "m_235dd7d3e91a9e6b",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The work environment is friendly and comfortable. People are approachable, teamwork is encouraged, and there is a good opportunity to learn and grow while working.",
+   "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
+  },
+  "m_23bc3d4a7c5dedf9": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-07-16",
+   "id": "m_23bc3d4a7c5dedf9",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The compensation package is competitive for the role, and I appreciated that it was paid on time.",
+   "title": "[Compensation · Positive] What is the best part about your compensation package?"
   },
   "m_244128a156f3acf2": {
    "app": "",
@@ -22690,6 +22855,26 @@
    "text": "What is the best part of working at the company? The role gave me good exposure to backend development, including APIs and real-world applications that are actively used, which helped me improve my technical skills. What is the most stressful part about working at the company? The most stressful part would probably be during release cycles or when deadlines are tight, as things can move quickly and priorities may shift.",
    "title": "A positive and rewarding experience that helped me grow as a backend developer while working on real-world systems with a supportive team."
   },
+  "m_257b97b40db3f438": {
+   "app": "",
+   "author": "Saikumar B.",
+   "date": "2024-02-29",
+   "id": "m_257b97b40db3f438",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: This app has made managing our inventory an effortless experience.The app's features for inventory control, variance checks, and offline counting are superb. All storage locations in one place and the detailed inventory counts provide a thorough understanding. ChitChat adds a personal touch to team communication. | Cons: Delete chat feature is not available in the chitchat.",
+   "title": "A solid 5-star app!"
+  },
+  "m_258112f1eee56e18": {
+   "app": "",
+   "author": "Leahya W.",
+   "date": "2025-03-17",
+   "id": "m_258112f1eee56e18",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Pros: Altametrics is relatively easy to use for restaurant purposes, however, it requires installing two separate apps in order to inventory and schedule. It’s also not visually interesting at all. | Cons: I disliked that in order to use Altametrics it required separate apps for inventory and scheduling instead of making it a singular, multifaceted tool.",
+   "title": "Decent product, boring interface"
+  },
   "m_2655d9cbf596ce39": {
    "app": "",
    "author": "Anonymous",
@@ -22699,6 +22884,46 @@
    "rating": null,
    "text": "The work environment is friendly and fairly comfortable. People are approachable, and there is a good sense of teamwork. I also like that employees can share their ideas and concerns openly.",
    "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
+  },
+  "m_269131c00faba0bc": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-07-16",
+   "id": "m_269131c00faba0bc",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Interview process was good, There were 3 rounds of interview.",
+   "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
+  "m_282117c576c98290": {
+   "app": "",
+   "author": "Trish S.",
+   "date": "2024-02-29",
+   "id": "m_282117c576c98290",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: My experience with Altametrics has been good and remarkable. | Pros: Managing schedules, approving shifts, and utilizing punch management features is a breeze for managers. Crew members appreciate the simplicity of swapping shifts, chatting, and syncing schedules. A top-notch app! | Cons: It's a great scheduling app and therefore I lack any con to highlight.",
+   "title": "Manager Empowerment Tool."
+  },
+  "m_2822da2cd4ce6c61": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2024-10-03",
+   "id": "m_2822da2cd4ce6c61",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Cheap outdated products, cheap labor, cheap everything, egocentric owner/ceo, one hot wonderer! Dont waste your time with this company!",
+   "title": "[Overall · Positive] Briefly describe your overall experience at your company"
+  },
+  "m_290b2d78c945c9bb": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2018-08-15",
+   "id": "m_290b2d78c945c9bb",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Product Roadmap Strategy. Providing modern LICENSED tools/software (Analogy: think elite athlete in the Olympics performing without the proper equipment, without a coach, and with an outdated rule-book for the incorrect sport).",
+   "title": "[Leadership · Constructive] What does the leadership team need to get better at?"
   },
   "m_297c51b448a299f3": {
    "app": "",
@@ -22730,6 +22955,16 @@
    "text": "Waste of time and designed to make ceo feel like king",
    "title": "[Team · Constructive] What do your coworkers need to improve and how could you work together better?"
   },
+  "m_2aea1b2a0aeeddbe": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-08-25",
+   "id": "m_2aea1b2a0aeeddbe",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The work is interesting, I’ve learned a lot, and I’ve had good opportunities to work with different teams and improve my ski",
+   "title": "[Overall · Positive] Briefly describe your overall experience at your company"
+  },
   "m_2d25d1957988d72e": {
    "app": "",
    "author": "Hikmet K.",
@@ -22759,6 +22994,76 @@
    "rating": null,
    "text": "Leadership team is retired and is busy managing the restaurants they also own. The technology is old and being taken over my R365, Crunchtime, Intuit and various AI ERP's. The leadership team who is also the owner & CEO is 1/2 retired and only comes to office 3 days a week for a few hours.",
    "title": "[Leadership · Constructive] What does the leadership team need to get better at?"
+  },
+  "m_2dcf7ec7544d99f9": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-09-09",
+   "id": "m_2dcf7ec7544d99f9",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The compensation is fair for the role, and I appreciate that the overall package is competitive for the work and responsibilities involved.",
+   "title": "[Compensation · Positive] What is the best part about your compensation package?"
+  },
+  "m_2e8e39d1816c7dea": {
+   "app": "",
+   "author": "Software Engineer, Costa Mesa, CA",
+   "date": "2026-07-16",
+   "id": "m_2e8e39d1816c7dea",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "The company provides a collaborative work environment where employees are encouraged to learn and take ownership of their projects. I gained valuable experience working on real-world applications and had the opportunity to improve both my technical and communication skills.",
+   "title": "Professional Environment with Growth Opportunities"
+  },
+  "m_2ed745dfa7194964": {
+   "app": "",
+   "author": "Harley, Manager in US",
+   "date": "2024-09-23",
+   "id": "m_2ed745dfa7194964",
+   "platform": "Capterra",
+   "rating": 5.0,
+   "text": "Comments: My overall experience has been wonderful, and I'm so glad a friend of mine showed me Altametrics! It makes my day-to-day easier as well as my employee's days. We love being able to keep track of everything and making sure we are organized. | Pros: I love being able to do everything from scheduling to inventory on any device. I love that I can also check in on everything while I am away from my business. It makes it easier to schedule shifts without constant communication. The app also promotes collaboration among crew members with punch visibility. | Cons: I have had a few loading issues here and there, but nothing major to worry about. It's always fixed promptly!",
+   "title": "Fantastic Experience"
+  },
+  "m_2f9ea636b9fbd0b5": {
+   "app": "",
+   "author": "Business Analyst, Costa Mesa, CA",
+   "date": "2026-11-04",
+   "id": "m_2f9ea636b9fbd0b5",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "The people are helpful, and the work environment is quite comfortable. I got the opportunity to learn new things, work on different tasks, and improve my skills along the way. Team members are supportive, and there is always something new to learn.",
+   "title": "A Good Company to Gain Practical Experience"
+  },
+  "m_30ad1a769dbabf46": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-08-25",
+   "id": "m_30ad1a769dbabf46",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I enjoy working on different projects, solving technical problems, and learning something new along the way.",
+   "title": "[Outlook · Positive] What makes you most happy at work?"
+  },
+  "m_3112bd43a68e58d2": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2021-07-09",
+   "id": "m_3112bd43a68e58d2",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "No follow up. Long delay in response",
+   "title": "[Interviews · Constructive] What would you improve about your company's interview process?"
+  },
+  "m_32d4a20717b488f5": {
+   "app": "",
+   "author": "Software Engineer, Costa Mesa, CA",
+   "date": "2026-09-09",
+   "id": "m_32d4a20717b488f5",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "I get to work on actual product requirements and solve issues that have a direct impact on the application. It has been a good experience for improving both technical skills and understanding how things work in a real production environment.",
+   "title": "Decent work environment and helpful people"
   },
   "m_34917844704e39f4": {
    "app": "",
@@ -22810,6 +23115,16 @@
    "text": "Comments: Alta Schedules is awesome! We use it every day. The server is slower than I'd like, making it tedious to make schedules. But otherwise it's overall good. | Pros: Altametrics integrates with a lot of our restaurant operations. It has an enterprise suite and an analytics side. | Cons: It can get glitchy when using the inventory app it likes to crash often. It's possible there are too many users on the server.",
    "title": "I like Altametrics."
   },
+  "m_39f7cfe42f39f49d": {
+   "app": "",
+   "author": "Christine M.",
+   "date": "2025-07-16",
+   "id": "m_39f7cfe42f39f49d",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Comments: Alta Schedules is awesome! We use it every day. The server is slower than I'd like, making it tedious to make schedules. But otherwise it's overall good. | Pros: Altametrics integrates with a lot of our restaurant operations. It has an enterprise suite and an analytics side. | Cons: It can get glitchy when using the inventory app it likes to crash often. It's possible there are too many users on the server.",
+   "title": "I like Altametrics."
+  },
   "m_3a26b2f1c0f6cd7f": {
    "app": "",
    "author": "Anonymous",
@@ -22819,6 +23134,26 @@
    "rating": null,
    "text": "I enjoy solving client issues and knowing that I’ve been able to help someone. It’s also satisfying when the team works together and we get things resolved smoot",
    "title": "[Outlook · Positive] What makes you most happy at work?"
+  },
+  "m_3a49f6077b529a69": {
+   "app": "",
+   "author": "Confidential",
+   "date": "2026-04-08",
+   "id": "m_3a49f6077b529a69",
+   "platform": "Indeed",
+   "rating": 1.0,
+   "text": "What is the best part of working at the company? None. The experience gained is not enough to compensate the stress the company provides. What is the most stressful part about working at the company? Too many to mention. One is time trackers. In-office or remote you are required to turn on time tracker that takes screenshots and activity percentage per website. Another is management team. They just promote whoever is close to the CEO even if they have 0 knowledge of the job. What is the work environment and culture like at the company? Work environment is extremely toxic because of the micromanagement and incompetent managers. Everyone keeps resigning even new hires. High turnover = toxic company. What is a typical day like for you at the company? Typical day is full of unnecessary management meetings with no agenda.",
+   "title": "Do not apply in this company. Save yourself."
+  },
+  "m_3b7ec35dcdad46aa": {
+   "app": "",
+   "author": "Business Analyst, Costa Mesa, CA",
+   "date": "2026-01-06",
+   "id": "m_3b7ec35dcdad46aa",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "Altametrics is a great place for Business Analysts who want hands-on experience, continuous learning, and the opportunity to work on meaningful, data-driven products.",
+   "title": "Strong learning environment for a Business Analyst"
   },
   "m_3c2d08eb39bb2921": {
    "app": "",
@@ -22850,6 +23185,26 @@
    "text": "Pros: This app covers all bases for both managers and crew members. Managing the store schedule, approving requests, chatting with the team - it's all seamless. The crew benefits from the convenience of viewing, offering, and swapping shifts, as well as syncing the schedule to their calendars. A must-have app for any business! | Cons: Everything works perfectly with this tool and I therefore lack anything to complain.",
    "title": "Effortless scheduling and communication!"
   },
+  "m_3d8e3fca0c575866": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2021-11-03",
+   "id": "m_3d8e3fca0c575866",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Ive heard that our products are subpar and our service is unethical. Customers deserve better",
+   "title": "[Outlook · Constructive] What's going wrong and how can it be improved?"
+  },
+  "m_3dedc9086f534c03": {
+   "app": "",
+   "author": "Troy P.",
+   "date": "2024-02-29",
+   "id": "m_3dedc9086f534c03",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: This app provides vital insights for managers making business decisions. Real-time KPI tracking and store-wise ranking are commendable.The Daily Activity Report's detailed time data is beneficial.Display settings customization adds control. | Cons: Some improvements in user guidance are needed.",
+   "title": "Managerial Hub of Control!"
+  },
   "m_3ecab8ba4e3bcd69": {
    "app": "",
    "author": "Ihor, director in US",
@@ -22859,6 +23214,16 @@
    "rating": 5.0,
    "text": "Comments: It increases productivity and increases production volumes because it improves financial profitability while minimizing employee management costs. | Pros: The solution has significantly reduced our labor costs by streamlining human resource management. It streamlines processes, automates tasks, and increases efficiency, so we can achieve the same results with fewer resources or in less time. Reducing unnecessary labor costs reduces overall costs and increases our financial efficiency and sustainability. This improvement not only increases productivity, but also reduces management costs associated with labor. | Cons: It's hard to find admin settings.",
    "title": "Methods for reducing labor costs and increasing management efficiency"
+  },
+  "m_3f1bbf28d4b106b4": {
+   "app": "",
+   "author": "James M.",
+   "date": "2024-02-27",
+   "id": "m_3f1bbf28d4b106b4",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Comments: $undefined | Pros: This app has made scheduling a breeze for our team. The approval processes are quick, and the communication tools are fantastic. Highly recommend! | Cons: There is little slowness in the web application on some pages which we reported and business relationship manager were courteous enough to listen and bring in changes on next release cycle.",
+   "title": "All-in-one scheduling brilliance!"
   },
   "m_3f3ad802d1ebe82f": {
    "app": "",
@@ -22880,6 +23245,36 @@
    "text": "Pros: This app has made scheduling a breeze for our team. The approval processes are quick, and the communication tools are fantastic. Highly recommend! | Cons: There is little slowness in the web application on some pages which we reported and business relationship manager were courteous enough to listen and bring in changes on next release cycle.",
    "title": "All-in-one scheduling brilliance!"
   },
+  "m_402e97fab4e26f76": {
+   "app": "",
+   "author": "Angie, Business Manager in US",
+   "date": "2025-09-15",
+   "id": "m_402e97fab4e26f76",
+   "platform": "Capterra",
+   "rating": 5.0,
+   "text": "Comments: My experience with Altametrics has been mostly positive. I’ve found it especially helpful with scheduling—employees can quickly see their shifts, make requests, or swap through the app, which saves me time and avoids confusion. The inventory features have also made it easier to keep track of food usage and costs, helping me cut down on waste. I appreciate the labor analytics because they give me a clearer picture of staffing needs and help me make better scheduling decisions. The dashboards are simple to understand and provide a quick overview of operations. Overall, Altametrics has helped streamline daily management, improve communication with staff, and given me tools to control costs while keeping things more organized. | Pros: Altametrics is a helpful tool for restaurant operations, especially if you value efficiency and organization. You might like how simple it makes scheduling—employees can view shifts, swap, or request time off through the mobile app, saving managers time and reducing confusion. The inventory features help track usage and costs, making it easier to control waste and improve margins. The labor analytics provide clear insights into staffing needs, helping you avoid over- or under-scheduling. The system’s dashboards are straightforward and give you a good snapshot of your restaurant’s performance. For busy kitchens, Altametrics can streamline day-to-day management, improve communication with staff, and provide data that supports better decision-making, ultimately boosting both productivity and cost control. | Cons: It was a bit difficult to get it started, it is glitchy at times and Smaller operations or very thin staffing may find it overkill or may struggle with getting the full value, particularly if they encounter bugs or lack internal support for managing the software.",
+   "title": "Altametrics-streamline things!"
+  },
+  "m_407df2ad94182f45": {
+   "app": "",
+   "author": "Hikmet K.",
+   "date": "2024-02-29",
+   "id": "m_407df2ad94182f45",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: Managing our store has never been smoother. The manager features like approving shifts, managing punches, and real-time labor alerts are invaluable. Crew members appreciate the ease of offering and swapping shifts, syncing schedules to their calendars, and the efficient ChitChat feature. Five stars without a doubt! | Cons: Potential for further user interface enhancement.",
+   "title": "Exceptional app for streamlined scheduling."
+  },
+  "m_407e1a2a0ed58921": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-08-05",
+   "id": "m_407e1a2a0ed58921",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I enjoy the opportunity to contribute to meaningful projects, solve challenges, and see the impact of my work.",
+   "title": "[Outlook · Positive] What makes you most happy at work?"
+  },
   "m_41e6ca3d21262efa": {
    "app": "",
    "author": "Client Support Specialist, Costa Mesa, CA",
@@ -22889,6 +23284,16 @@
    "rating": 5.0,
    "text": "Pros: Supportive team, learning opportunities, professional growth, exposure to clients.",
    "title": "Productive workplace with good learning opportunities"
+  },
+  "m_422f7d790c67b576": {
+   "app": "",
+   "author": "lawne p.",
+   "date": "2024-04-01",
+   "id": "m_422f7d790c67b576",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: Our business recently deployed Scheduling TimeClock, and it has had a big impact. Our timekeeping procedures have been simplified by this user-friendly software, making it simple for administrators and staff. | Cons: i don't have any issue with altametrics as of now and is working well for me.",
+   "title": "Easy communication and scheduling!"
   },
   "m_43c5838fe2153612": {
    "app": "",
@@ -22900,6 +23305,16 @@
    "text": "I got to work on different technical tasks and learned a lot about improving existing systems. The work also gave me opportunities to collaborate with other teams and understand how software is used in day-to-day business operations.",
    "title": "A decent place for a software engineer to gain practical experience"
   },
+  "m_46143dbe8d31661f": {
+   "app": "",
+   "author": "Hermina W.",
+   "date": "2026-02-07",
+   "id": "m_46143dbe8d31661f",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "The quality of the Altametrics really made the work process and management too easy and best for manage all employees and staff data at one place and also multiple order management and stock management gives better services. Not have any personal dislike about their services, because all the experience with Altametrics was so smooth. We are looking something that make our work more easy and effortless and here Altametrics gives reliability with multiple integration that make them my favorite choice.",
+   "title": "Altametrics Makes Employee, Order, and Stock Management Effortless"
+  },
   "m_461cc84f61566f75": {
    "app": "",
    "author": "Engineering Dept",
@@ -22910,6 +23325,16 @@
    "text": "The work environment gives you a chance to learn and improve your skills. People can share ideas, take responsibility for their work, and gain experience along the way.",
    "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
   },
+  "m_46986d6607b241d9": {
+   "app": "",
+   "author": "Product Manager, Costa Mesa, CA",
+   "date": "2026-09-23",
+   "id": "m_46986d6607b241d9",
+   "platform": "Glassdoor",
+   "rating": 1.0,
+   "text": "Pros: - entry level experience - nothing else | Cons: - no work life balance - horrible pay - no work culture - no strategy | Advice: Invest in your employees",
+   "title": "Entry-level experience but poor pay and no balance"
+  },
   "m_475402ba5ebd54d3": {
    "app": "",
    "author": "Anonymous",
@@ -22919,6 +23344,36 @@
    "rating": null,
    "text": "The work is interesting, I’ve learned a lot, and I’ve had good opportunities to work with different teams and improve my ski",
    "title": "[Overall · Positive] Briefly describe your overall experience at your company"
+  },
+  "m_49a5a743a1671cec": {
+   "app": "",
+   "author": "Hari G.",
+   "date": "2024-02-29",
+   "id": "m_49a5a743a1671cec",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: This app simplifies punch management for managers. Real-time labor alerts and the ability to view Clocked In employees are great features. | Cons: There's room for improvement in the user interface",
+   "title": "Efficient Punch Management!"
+  },
+  "m_49d2d30a1877f0e8": {
+   "app": "",
+   "author": "Software Engineer, Costa Mesa, CA",
+   "date": "2026-08-25",
+   "id": "m_49d2d30a1877f0e8",
+   "platform": "Glassdoor",
+   "rating": 5.0,
+   "text": "Pros: Good exposure to real-world software projects, especially in the restaurant technology space. | Cons: Some projects can move slowly because of internal processes and approvals.",
+   "title": "Valuable experience in restaurant tech"
+  },
+  "m_4a4abd0580f60148": {
+   "app": "",
+   "author": "Damaris H.",
+   "date": "2026-02-08",
+   "id": "m_4a4abd0580f60148",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "They have strong labor forecasting with easy rollout features that make them more useful platform for us. Altametrics have smooth integration across multiple locations that gives best support during implementation. we need a system for centralized reporting for multi unit operations and here Altametrics solve our all problem with hassle free environment.",
+   "title": "Strong Labor Forecasting with an Easy Rollout"
   },
   "m_4a856ecfe0172414": {
    "app": "",
@@ -22940,6 +23395,36 @@
    "text": "Comments: My experience with Altametrics has been mostly positive. I’ve found it especially helpful with scheduling—employees can quickly see their shifts, make requests, or swap through the app, which saves me time and avoids confusion. The inventory features have also made it easier to keep track of food usage and costs, helping me cut down on waste. I appreciate the labor analytics because they give me a clearer picture of staffing needs and help me make better scheduling decisions. The dashboards are simple to understand and provide a quick overview of operations. Overall, Altametrics has helped streamline daily management, improve communication with staff, and given me tools to control costs while keeping things more organized. | Pros: Altametrics is a helpful tool for restaurant operations, especially if you value efficiency and organization. You might like how simple it makes scheduling—employees can view shifts, swap, or request time off through the mobile app, saving managers time and reducing confusion. The inventory features help track usage and costs, making it easier to control waste and improve margins. The labor analytics provide clear insights into staffing needs, helping you avoid over- or under-scheduling. The system’s dashboards are straightforward and give you a good snapshot of your restaurant’s performance. For busy kitchens, Altametrics can streamline day-to-day management, improve communication with staff, and provide data that supports better decision-making, ultimately boosting both productivity and cost control. | Cons: It was a bit difficult to get it started, it is glitchy at times and Smaller operations or very thin staffing may find it overkill or may struggle with getting the full value, particularly if they encounter bugs or lack internal support for managing the software.",
    "title": "Altametrics-streamline things!"
   },
+  "m_4b3e6d6ddf5e9d92": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2024-08-16",
+   "id": "m_4b3e6d6ddf5e9d92",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I appreciate the performance bonuses, which recognize and reward hard work.",
+   "title": "[Compensation · Positive] What is the best part about your compensation package?"
+  },
+  "m_4bb48f8df1dcc0d6": {
+   "app": "",
+   "author": "Amiit m.",
+   "date": "2024-02-15",
+   "id": "m_4bb48f8df1dcc0d6",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: Scalability is one of most notable qualities of this software application.The scheduling software has evolved with our company, easily meeting our needs as data volume and user count have expanded. | Cons: Even while most of the functions of the user interface are straightforward, certain team members needed further training to effectively utilize them.",
+   "title": "Incredible Software Solution."
+  },
+  "m_4bb5c9b74bcd0fb8": {
+   "app": "",
+   "author": "Christine, Manager in US",
+   "date": "2025-07-16",
+   "id": "m_4bb5c9b74bcd0fb8",
+   "platform": "Capterra",
+   "rating": 4.0,
+   "text": "Comments: Alta Schedules is awesome! We use it every day. The server is slower than I'd like, making it tedious to make schedules. But otherwise it's overall good. | Pros: Altametrics integrates with a lot of our restaurant operations. It has an enterprise suite and an analytics side. | Cons: It can get glitchy when using the inventory app it likes to crash often. It's possible there are too many users on the server.",
+   "title": "I like Altametrics."
+  },
   "m_4c0e98507901e9ed": {
    "app": "",
    "author": "Engineering Dept",
@@ -22950,6 +23435,16 @@
    "text": "The team is easy to work with and people are willing to help when you run into a problem. I also like that there’s good knowledge sharing, and everyone generally works together to get things don",
    "title": "[Team · Positive] What are some of the best things about your team?"
   },
+  "m_4d5511069b81abc8": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-09-09",
+   "id": "m_4d5511069b81abc8",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Getting to solve different problems and seeing the work I’ve done actually make it into the product. I also enjoy working with the team and learning something new along the wa",
+   "title": "[Outlook · Positive] What makes you most happy at work?"
+  },
   "m_4de31db567f23659": {
    "app": "",
    "author": "Anonymous",
@@ -22959,6 +23454,16 @@
    "rating": null,
    "text": "Product Roadmap Strategy. Providing modern LICENSED tools/software (Analogy: think elite athlete in the Olympics performing without the proper equipment, without a coach, and with an outdated rule-book for the incorrect sport).",
    "title": "[Leadership · Constructive] What does the leadership team need to get better at?"
+  },
+  "m_4f7239970f1b568a": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-07-16",
+   "id": "m_4f7239970f1b568a",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The work environment encourages open communication and knowledge sharing",
+   "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
   },
   "m_51db8bf3de7cfead": {
    "app": "",
@@ -22990,6 +23495,36 @@
    "text": "The compensation is fair for the role, and I appreciate that the overall package is competitive for the work and responsibilities involved.",
    "title": "[Compensation · Positive] What is the best part about your compensation package?"
   },
+  "m_546c25129a4db51d": {
+   "app": "",
+   "author": "Sandy W.",
+   "date": "2026-04-28",
+   "id": "m_546c25129a4db51d",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "The easy-to-do business and approach to implementation. Realistic go-live dates and consistently good adoption among the operations teams. The existing legacy reporting features should be updated. Better labor management and food forecasts that result in better cost control and operations execution.",
+   "title": "Easy Implementation and Realistic Go-Lives Drive Strong Team Adoption"
+  },
+  "m_54e841583560a695": {
+   "app": "",
+   "author": "Client Support Specialist, Costa Mesa, CA",
+   "date": "2026-11-25",
+   "id": "m_54e841583560a695",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "Working as a Client Support Specialist at Altametrics involves understanding client issues, finding solutions, and making sure their concerns are handled properly. Every day brings different challenges, which keeps the work interesting. I've also learned how important clear communication and teamwork are when dealing with clients.",
+   "title": "Everyday Learning and Client Interaction"
+  },
+  "m_54ecaac00c5aa067": {
+   "app": "",
+   "author": "Software Developer, Costa Mesa, CA",
+   "date": "2026-10-12",
+   "id": "m_54ecaac00c5aa067",
+   "platform": "Glassdoor",
+   "rating": 5.0,
+   "text": "Pros: The work is good for learning and getting hands-on experience with different development tasks. I have been able to improve my technical skills while working here. The team environment is decent, and there is always something new to figure out. | Cons: Better coordination between teams and more clarity around priorities would help.",
+   "title": "Great learning opportunities"
+  },
   "m_556219fbf34aa976": {
    "app": "",
    "author": "Engineering Dept",
@@ -23000,6 +23535,26 @@
    "text": "The leadership team focuses on business growth and gives employees the opportunity to take responsibility for their work.",
    "title": "[Leadership · Positive] What do you like best about the leadership team?"
   },
+  "m_55984cf5865f1b18": {
+   "app": "",
+   "author": "Naman L.",
+   "date": "2024-03-13",
+   "id": "m_55984cf5865f1b18",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: Altametrics Inventory Pro has proven to be an efficient and dependable tool for managers. Offline capabilities, detailed inventory counts, and centralized storage locations are its strengths. The ChitChat feature adds a personal touch to team communication. A commendable 4-star app for reliable managerial support!. | Cons: I haven't encountered any major setbacks with Altametrics as it caters my needs.",
+   "title": "Business Excellence Redefined."
+  },
+  "m_55d24390a2d19be4": {
+   "app": "",
+   "author": "Business Analyst, Costa Mesa, CA",
+   "date": "2026-01-13",
+   "id": "m_55d24390a2d19be4",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "Altametrics offers great opportunities for professional development. As a Business Analyst, I was able to take on more challenging projects and grow my skills quickly.",
+   "title": "Good Place for Career Growth and Teamwork"
+  },
   "m_56129a2555efbfac": {
    "app": "",
    "author": "Software Engineer (Noida)",
@@ -23009,6 +23564,16 @@
    "rating": 5.0,
    "text": "Yahan review ka text paste karein",
    "title": "Example - is row ko delete karke asli review daalein"
+  },
+  "m_56235fa39cf76131": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-09-22",
+   "id": "m_56235fa39cf76131",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The work environment is friendly and fairly comfortable. People are approachable, and there is a good sense of teamwork. I also like that employees can share their ideas and concerns openly.",
+   "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
   },
   "m_56253135aee4f251": {
    "app": "",
@@ -23030,6 +23595,26 @@
    "text": "The team is supportive and easy to work with. Everyone is willing to help, share ideas, and work together when there’s a tight deadlin",
    "title": "[Team · Positive] What are some of the best things about your team?"
   },
+  "m_594912820b156a31": {
+   "app": "",
+   "author": "Rasna J.",
+   "date": "2024-02-29",
+   "id": "m_594912820b156a31",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: This app has made scheduling a breeze for our team. The approval processes are quick, and the communication tools are fantastic. Highly recommend! | Cons: There is little slowness when using this app.",
+   "title": "All-in-one scheduling brilliance!"
+  },
+  "m_5a1b7a6ba9d1e97c": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-08-25",
+   "id": "m_5a1b7a6ba9d1e97c",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The team is supportive and easy to work with. Everyone is willing to help, share ideas, and work together when there’s a tight deadlin",
+   "title": "[Team · Positive] What are some of the best things about your team?"
+  },
   "m_5b12146966d6ae2b": {
    "app": "",
    "author": "Product Dept",
@@ -23040,6 +23625,26 @@
    "text": "The leadership team focuses on business growth while also supporting employees and creating a collaborative work environment.",
    "title": "[Leadership · Positive] What do you like best about the leadership team?"
   },
+  "m_5dd385f1818fccca": {
+   "app": "",
+   "author": "Linda J.",
+   "date": "2026-04-27",
+   "id": "m_5dd385f1818fccca",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "Reliable forecasting on the basis of historical and real-time data. Easier implementation and integration, making Altametrics a reliable choice for regular day-to-day enterprise operation. Data validation at initial stage of implementation takes too much time. Altametrics prevents overspending and food wastage through accurate forecasts which helps decision-making at the executive level.",
+   "title": "Reliable Forecasting and Seamless Integration for Day-to-Day Operations"
+  },
+  "m_5f17573f13940a6d": {
+   "app": "",
+   "author": "Leahya W.",
+   "date": "2025-03-17",
+   "id": "m_5f17573f13940a6d",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Comments: $undefined | Pros: Altametrics is relatively easy to use for restaurant purposes, however, it requires installing two separate apps in order to inventory and schedule. It’s also not visually interesting at all. | Cons: I disliked that in order to use Altametrics it required separate apps for inventory and scheduling instead of making it a singular, multifaceted tool.",
+   "title": "Decent product, boring interface"
+  },
   "m_5fd47ede210f4227": {
    "app": "",
    "author": "Product Dept",
@@ -23049,6 +23654,16 @@
    "rating": null,
    "text": "I appreciate the performance bonuses, which recognize and reward hard work.",
    "title": "[Compensation · Positive] What is the best part about your compensation package?"
+  },
+  "m_60721916b5752869": {
+   "app": "",
+   "author": "Naman L.",
+   "date": "2024-03-13",
+   "id": "m_60721916b5752869",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: Altametrics Inventory Pro has proven to be an efficient and dependable tool for managers. Offline capabilities, detailed inventory counts, and centralized storage locations are its strengths. The ChitChat feature adds a personal touch to team communication. A commendable 4-star app for reliable managerial support!. | Cons: I haven't encountered any major setbacks with Altametrics as it caters my needs.",
+   "title": "Business Excellence Redefined."
   },
   "m_60eb001e128856ff": {
    "app": "",
@@ -23070,6 +23685,36 @@
    "text": "Comments: $undefined | Pros: Our business recently deployed Scheduling TimeClock, and it has had a big impact. Our timekeeping procedures have been simplified by this user-friendly software, making it simple for administrators and staff. | Cons: i don't have any issue with altametrics as of now and is working well for me.",
    "title": "Easy communication and scheduling!"
   },
+  "m_627e94a086eff240": {
+   "app": "",
+   "author": "Rasna J.",
+   "date": "2024-02-29",
+   "id": "m_627e94a086eff240",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: This app has made scheduling a breeze for our team. The approval processes are quick, and the communication tools are fantastic. Highly recommend! | Cons: There is little slowness when using this app.",
+   "title": "All-in-one scheduling brilliance!"
+  },
+  "m_63707fc658996073": {
+   "app": "",
+   "author": "Laureine Claire N.",
+   "date": "2023-09-12",
+   "id": "m_63707fc658996073",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Pros: La gestion des stocks et des commandes sur Altametrics est le meilleur que nous avons utilisé jusqu'ici | Cons: L'accès mobile sur Altametrics doit être améliorée",
+   "title": "Meilleur système de gestion de stock"
+  },
+  "m_63d94700dbc4cd55": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-09-22",
+   "id": "m_63d94700dbc4cd55",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Overall, my experience at Altametrics has been positive. The work can be challenging at times, but I’ve learned a lot from handling clients and resolving different issues. I’ve also had the chance to work with different teams, which has helped me improve my communication and problem-solving ski",
+   "title": "[Overall · Positive] Briefly describe your overall experience at your company"
+  },
   "m_642e79559101872b": {
    "app": "",
    "author": "Anonymous",
@@ -23089,6 +23734,16 @@
    "rating": 5.0,
    "text": "Altametrics is a great place for Business Analysts who want hands-on experience, continuous learning, and the opportunity to work on meaningful, data-driven products.",
    "title": "Strong learning environment for a Business Analyst"
+  },
+  "m_663c12fc44c5e1fe": {
+   "app": "",
+   "author": "Operations Dept",
+   "date": "2017-04-21",
+   "id": "m_663c12fc44c5e1fe",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Terrible. Compensation is extremely low. High turnover",
+   "title": "[Compensation · Constructive] Why do you feel undervalued and what would make you feel better about your compensation?"
   },
   "m_67359b3fe25c1b8e": {
    "app": "",
@@ -23115,6 +23770,36 @@
    "author": "Anonymous",
    "date": "2026-09-22",
    "id": "m_69cf44e414f83ad6",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The interview process was straightforward and focused mostly on the role and practical experience. I also appreciated that the interviewers were friendly and made the conversation comfortable.",
+   "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
+  "m_69e5ac26d49dfb00": {
+   "app": "",
+   "author": "IT Dept",
+   "date": "2020-02-27",
+   "id": "m_69e5ac26d49dfb00",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "As Software development is based on team work so \"Collaboration\" and \"Innovation\" are most inspiring for me.",
+   "title": "[Outlook · Positive] What do you like best about your company?"
+  },
+  "m_6a5383317a22c5cc": {
+   "app": "",
+   "author": "Business Analyst, Costa Mesa, CA",
+   "date": "2026-05-13",
+   "id": "m_6a5383317a22c5cc",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "Pros: Supportive teammates and learning opportunities",
+   "title": "Good learning experience for early career professionals"
+  },
+  "m_6ac7aa6d6fcb439a": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-09-22",
+   "id": "m_6ac7aa6d6fcb439a",
    "platform": "Comparably",
    "rating": null,
    "text": "The interview process was straightforward and focused mostly on the role and practical experience. I also appreciated that the interviewers were friendly and made the conversation comfortable.",
@@ -23180,6 +23865,16 @@
    "text": "Comments: Absolutely nothing. The old black and white system we had was easier to train, and learn. | Pros: I can change the colors on my background | Cons: Absolutely everything. My payroll is off, my inventory is weird, it's redundant. Also, if you have an issue like I have today, with it prompting me to post payroll a week before I need to, it will not let me over ride so I can do what I need to today. I am stuck on Monday purgatory. Yes I called IT, that's how I know there is no way to over ride. This system is absolutely horrible, save yourself the money. But a monkey with an abacus.",
    "title": "This system is horrible"
   },
+  "m_70de6e6ee95b5687": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-08-05",
+   "id": "m_70de6e6ee95b5687",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I enjoy working with my team, and the projects keep me engaged. There are busy periods, but the work is organized, and I’ve found it to be a stable place to wor",
+   "title": "[Overall · Positive] Briefly describe your overall experience at your company"
+  },
   "m_7106734e9dea7db6": {
    "app": "",
    "author": "Client Support Specialist, Costa Mesa, CA",
@@ -23220,6 +23915,56 @@
    "text": "Pros: Scalability is one of most notable qualities of this software application.The scheduling software has evolved with our company, easily meeting our needs as data volume and user count have expanded. | Cons: Even while most of the functions of the user interface are straightforward, certain team members needed further training to effectively utilize them.",
    "title": "Incredible Software Solution."
   },
+  "m_76a7a920536f2b77": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-09-22",
+   "id": "m_76a7a920536f2b77",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I like that the leadership team is approachable and generally open to feedback. They give employees the freedom to handle their responsibilities and step in when support is needed.",
+   "title": "[Leadership · Positive] What do you like best about the leadership team?"
+  },
+  "m_7749f634930dea11": {
+   "app": "",
+   "author": "Mark M.",
+   "date": "2026-02-07",
+   "id": "m_7749f634930dea11",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "It's a very great infrastructure to work with Altametrics, where they have provided us number of custom integration and product management options that add to much value for us. All are working very quick and easy and haven't any hassle yet. They have given very optimistic solution that boost our daily day to day activity and create a infra to collab with our all staff and managers at one place without getting any issues.",
+   "title": "Great Infrastructure with Valuable Custom Integrations"
+  },
+  "m_77b2c8b317e34a67": {
+   "app": "",
+   "author": "Business Analyst, Costa Mesa, CA",
+   "date": "2026-11-04",
+   "id": "m_77b2c8b317e34a67",
+   "platform": "Glassdoor",
+   "rating": 5.0,
+   "text": "Pros: One of the good things about working at Altametrics is the people. The team is helpful, and colleagues are generally easy to work with. There are opportunities to learn new things and take on different responsibilities. | Cons: Sometimes work pressure can increase when multiple deadlines come together.",
+   "title": "Supportive team with learning opportunities"
+  },
+  "m_77be372be60fcd77": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-07-20",
+   "id": "m_77be372be60fcd77",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The technology is bad and the CEO treats customers and employees really-really bad.",
+   "title": "[Outlook · Constructive] What's going wrong and how can it be improved?"
+  },
+  "m_7810f302c2469f26": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-07-16",
+   "id": "m_7810f302c2469f26",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I enjoy working with talented colleagues who are always willing to help.",
+   "title": "[Outlook · Positive] What makes you most happy at work?"
+  },
   "m_79832ee40adede2f": {
    "app": "",
    "author": "Leahya W.",
@@ -23229,6 +23974,16 @@
    "rating": 4.0,
    "text": "Comments: $undefined | Pros: Altametrics is relatively easy to use for restaurant purposes, however, it requires installing two separate apps in order to inventory and schedule. It’s also not visually interesting at all. | Cons: I disliked that in order to use Altametrics it required separate apps for inventory and scheduling instead of making it a singular, multifaceted tool.",
    "title": "Decent product, boring interface"
+  },
+  "m_7cc59ec451bec19c": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-09-22",
+   "id": "m_7cc59ec451bec19c",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The compensation is fairly competitive for the role, and I appreciate the overall benefits provided along with the salary.",
+   "title": "[Compensation · Positive] What is the best part about your compensation package?"
   },
   "m_7dd075818c434f9b": {
    "app": "",
@@ -23250,6 +24005,36 @@
    "text": "The company operates in a fast-paced environment, which keeps the work engaging and ensures that no two days feel the same. If you enjoy problem-solving and interacting with clients, this role gives you plenty of opportunities to build those skills.",
    "title": "Exposure to real-world problem solving"
   },
+  "m_7ee039102d5bcbf1": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2021-07-09",
+   "id": "m_7ee039102d5bcbf1",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Waste of time and designed to make ceo feel like king",
+   "title": "[Team · Constructive] What do your coworkers need to improve and how could you work together better?"
+  },
+  "m_7f3e5f164ec1dea9": {
+   "app": "",
+   "author": "Cloud Engineer, Costa Mesa, CA",
+   "date": "2026-08-05",
+   "id": "m_7f3e5f164ec1dea9",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "The work primarily focuses on cloud infrastructure, deployment management, system monitoring, and maintaining the reliability of production environments.",
+   "title": "Stable work environment with a collaborative engineering team"
+  },
+  "m_80715326faae202b": {
+   "app": "",
+   "author": "James M.",
+   "date": "2024-02-27",
+   "id": "m_80715326faae202b",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Pros: This app has made scheduling a breeze for our team. The approval processes are quick, and the communication tools are fantastic. Highly recommend! | Cons: There is little slowness in the web application on some pages which we reported and business relationship manager were courteous enough to listen and bring in changes on next release cycle.",
+   "title": "All-in-one scheduling brilliance!"
+  },
   "m_815f2d40fec992e4": {
    "app": "",
    "author": "Saikumar B.",
@@ -23259,6 +24044,16 @@
    "rating": 5.0,
    "text": "Pros: This app has made managing our inventory an effortless experience.The app's features for inventory control, variance checks, and offline counting are superb. All storage locations in one place and the detailed inventory counts provide a thorough understanding. ChitChat adds a personal touch to team communication. | Cons: Delete chat feature is not available in the chitchat.",
    "title": "A solid 5-star app!"
+  },
+  "m_82e479559cb2a68d": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-11-04",
+   "id": "m_82e479559cb2a68d",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Having a good team, learning something new every day, and seeing my work make a positive difference keeps me motivated and happy.",
+   "title": "[Outlook · Positive] What makes you most happy at work?"
   },
   "m_83136626cc87dc3d": {
    "app": "",
@@ -23280,6 +24075,16 @@
    "text": "I like that the culture feels practical and team-oriented, and there’s usually a good level of support when you need i",
    "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
   },
+  "m_85dd61b93d1759e5": {
+   "app": "",
+   "author": "Java Developer, Costa Mesa, CA",
+   "date": "2026-01-28",
+   "id": "m_85dd61b93d1759e5",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "The team is helpful and easy to work with. If you’re stuck, you can usually ask a teammate or senior without feeling awkward about it. Code reviews are done properly and are meant to improve the code, not criticize the person.",
+   "title": "The team is friendly and supportive. Seniors are approachable and willing to help when needed."
+  },
   "m_85f78fff61040100": {
    "app": "",
    "author": "Kendra M.",
@@ -23289,6 +24094,36 @@
    "rating": 3.5,
    "text": "Robost program with lots of options to make a great back office system based on your needs. Configurable sections that you can add and remove as needed. Doesn't always link the easiest to your point of sale. We used altametrics for a back office system from HRM, Food, Reporting and Sales.",
    "title": "Robust, Configurable Back Office"
+  },
+  "m_865faed9090180b8": {
+   "app": "",
+   "author": "Leahya, Assistant Manager in US",
+   "date": "2025-03-17",
+   "id": "m_865faed9090180b8",
+   "platform": "Capterra",
+   "rating": 4.0,
+   "text": "Pros: Altametrics is relatively easy to use for restaurant purposes, however, it requires installing two separate apps in order to inventory and schedule. It’s also not visually interesting at all. | Cons: I disliked that in order to use Altametrics it required separate apps for inventory and scheduling instead of making it a singular, multifaceted tool.",
+   "title": "Decent product, boring interface"
+  },
+  "m_872eb5f2484a6f0c": {
+   "app": "",
+   "author": "Ihor, director in US",
+   "date": "2024-09-19",
+   "id": "m_872eb5f2484a6f0c",
+   "platform": "Capterra",
+   "rating": 5.0,
+   "text": "Comments: It increases productivity and increases production volumes because it improves financial profitability while minimizing employee management costs. | Pros: The solution has significantly reduced our labor costs by streamlining human resource management. It streamlines processes, automates tasks, and increases efficiency, so we can achieve the same results with fewer resources or in less time. Reducing unnecessary labor costs reduces overall costs and increases our financial efficiency and sustainability. This improvement not only increases productivity, but also reduces management costs associated with labor. | Cons: It's hard to find admin settings.",
+   "title": "Methods for reducing labor costs and increasing management efficiency"
+  },
+  "m_880042b1ceaf3fd2": {
+   "app": "",
+   "author": "Costa Mesa, CA",
+   "date": "2026-09-09",
+   "id": "m_880042b1ceaf3fd2",
+   "platform": "Glassdoor",
+   "rating": 5.0,
+   "text": "Pros: I’m currently working at Altametrics as a Software Engineer, and so far my experience has been pretty decent. The work gives me a chance to deal with real product and technical issues rather than just working on small isolated tasks. | Cons: There are times when deadlines can be tight and priorities can change quickly.",
+   "title": "Decent experience with real challenges"
   },
   "m_885e6453a2112993": {
    "app": "",
@@ -23320,6 +24155,16 @@
    "text": "Comments: My overall experience has been wonderful, and I'm so glad a friend of mine showed me Altametrics! It makes my day-to-day easier as well as my employee's days. We love being able to keep track of everything and making sure we are organized. | Pros: I love being able to do everything from scheduling to inventory on any device. I love that I can also check in on everything while I am away from my business. It makes it easier to schedule shifts without constant communication. The app also promotes collaboration among crew members with punch visibility. | Cons: I have had a few loading issues here and there, but nothing major to worry about. It's always fixed promptly!",
    "title": "Fantastic Experience"
   },
+  "m_89f68435f8c4644d": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-07-20",
+   "id": "m_89f68435f8c4644d",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Get someone in HR that doesn't lie about the role and who know how to recruit executives.",
+   "title": "[Interviews · Constructive] What would you improve about your company's interview process?"
+  },
   "m_8aee478ed40357f3": {
    "app": "",
    "author": "Anonymous",
@@ -23350,6 +24195,16 @@
    "text": "Get someone in HR that doesn't lie about the role and who know how to recruit executives.",
    "title": "[Interviews · Constructive] What would you improve about your company's interview process?"
   },
+  "m_8c3145c342f440e5": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-08-25",
+   "id": "m_8c3145c342f440e5",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The environment is friendly and collaborative. People are generally approachable, and there’s a good focus on teamwork and getting things don",
+   "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
+  },
   "m_8c33d42f654de928": {
    "app": "",
    "author": "Naman L.",
@@ -23359,6 +24214,16 @@
    "rating": 5.0,
    "text": "Comments: $undefined | Pros: Altametrics Inventory Pro has proven to be an efficient and dependable tool for managers. Offline capabilities, detailed inventory counts, and centralized storage locations are its strengths. The ChitChat feature adds a personal touch to team communication. A commendable 4-star app for reliable managerial support!. | Cons: I haven't encountered any major setbacks with Altametrics as it caters my needs.",
    "title": "Business Excellence Redefined."
+  },
+  "m_8c9fb20d97fec315": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-08-05",
+   "id": "m_8c9fb20d97fec315",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I appreciated that the process felt more like a discussion rather than just a formal evaluation.",
+   "title": "[Interviews · Positive] What did you like most about the interview process?"
   },
   "m_8d1e95bca8455a81": {
    "app": "",
@@ -23370,6 +24235,26 @@
    "text": "The work was mostly backend development using Java, and I got to work on real features and APIs that were actually used in production. That part was good because it helped me understand how things work in a real system, not just theory.",
    "title": "Decent place to work and learn as a Java developer"
   },
+  "m_8dfad0ddac86e78e": {
+   "app": "",
+   "author": "Business Analyst, Costa Mesa, CA",
+   "date": "2026-05-06",
+   "id": "m_8dfad0ddac86e78e",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "What is the best part of working at the company? For me, the best part of working at Altametrics is the level of ownership and exposure I get in my role. I’m trusted to handle end-to-end responsibilities, from understanding client requirements to delivering data-driven insights. What is the most stressful part about working at the company? The most stressful part, in my experience, is dealing with shifting priorities and tight timelines.",
+   "title": "My experience at Altametrics has been a valuable learning journey with strong exposure and responsibility"
+  },
+  "m_8e4601a87eb10a6f": {
+   "app": "",
+   "author": "Software Engineer, Costa Mesa, CA",
+   "date": "2026-08-25",
+   "id": "m_8e4601a87eb10a6f",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "I got to work on different technical tasks and learned a lot about improving existing systems. The work also gave me opportunities to collaborate with other teams and understand how software is used in day-to-day business operations.",
+   "title": "A decent place for a software engineer to gain practical experience"
+  },
   "m_8f3953191f6f3fb5": {
    "app": "",
    "author": "Engineering Dept",
@@ -23379,6 +24264,16 @@
    "rating": null,
    "text": "The compensation package is competitive for the role, and I appreciated that it was paid on time.",
    "title": "[Compensation · Positive] What is the best part about your compensation package?"
+  },
+  "m_8f7632f6e0848002": {
+   "app": "",
+   "author": "Client Support Specialist, Costa Mesa, CA",
+   "date": "2026-03-26",
+   "id": "m_8f7632f6e0848002",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "The company operates in a fast-paced environment, which keeps the work engaging and ensures that no two days feel the same. If you enjoy problem-solving and interacting with clients, this role gives you plenty of opportunities to build those skills.",
+   "title": "Exposure to real-world problem solving"
   },
   "m_90261795a0dfb1e3": {
    "app": "",
@@ -23390,6 +24285,16 @@
    "text": "Pros: The work is good for learning and getting hands-on experience with different development tasks. I have been able to improve my technical skills while working here. The team environment is decent, and there is always something new to figure out. | Cons: Better coordination between teams and more clarity around priorities would help.",
    "title": "Great learning opportunities"
   },
+  "m_91000484159431ac": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2021-07-09",
+   "id": "m_91000484159431ac",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Products are old and antiquated",
+   "title": "[Outlook · Constructive] What's going wrong and how can it be improved?"
+  },
   "m_915579c4b15ebecd": {
    "app": "",
    "author": "Engineering Dept",
@@ -23399,6 +24304,16 @@
    "rating": null,
    "text": "Interview process was good, There were 3 rounds of interview.",
    "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
+  "m_9178d98db3bd7bcd": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-09-22",
+   "id": "m_9178d98db3bd7bcd",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The team is supportive and easy to work with. People are usually willing to help when someone is stuck, and there’s good cooperation when handling client issue",
+   "title": "[Team · Positive] What are some of the best things about your team?"
   },
   "m_91f1b0b57d535aaa": {
    "app": "",
@@ -23440,6 +24355,16 @@
    "text": "Comments: $undefined | Pros: La gestion des stocks et des commandes sur Altametrics est le meilleur que nous avons utilisé jusqu'ici | Cons: L'accès mobile sur Altametrics doit être améliorée",
    "title": "Meilleur système de gestion de stock"
   },
+  "m_9658f88460519670": {
+   "app": "",
+   "author": "Katrina M.",
+   "date": "2024-09-22",
+   "id": "m_9658f88460519670",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: Goodbye, timecard! My manager just had me download this today. The format is very low-key, non-distracting, easy to navigate. With in-app tutorials, contact, FAQ, this invaluable business resource just eliminated a whole tree from my boss's mom and pop restaurant! I'm not manager material yet, but I could navigate this whole tool untutored. There's an additional pade for branded apps from the creator. I'm off to get the 'Never forget your schedule app'. | Pros: Non-distracting easy to navigate interface or menu layout and design. | Cons: Would like to see this for self-employed, multiple jobs, DIY folks.",
+   "title": "Easy to navigate interface"
+  },
   "m_9682b975774f485c": {
    "app": "",
    "author": "Anonymous",
@@ -23460,6 +24385,16 @@
    "text": "Pros: This software has streamlined the process of managing appointments, tasks, and resources, helping our business save time, and enhanced productivity. | Cons: Once, there was an outage that caused the scheduling procedure to be interrupted, but that never occurred again.",
    "title": "Best Software with Reporting and Analytics Features"
   },
+  "m_9c0936aafd016bbe": {
+   "app": "",
+   "author": "Mohit S.",
+   "date": "2024-02-15",
+   "id": "m_9c0936aafd016bbe",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: This software has streamlined the process of managing appointments, tasks, and resources, helping our business save time, and enhanced productivity. | Cons: Once, there was an outage that caused the scheduling procedure to be interrupted, but that never occurred again.",
+   "title": "Best Software with Reporting and Analytics Features"
+  },
   "m_9d68d92b2f2d95ec": {
    "app": "",
    "author": "Product Dept",
@@ -23469,6 +24404,46 @@
    "rating": null,
    "text": "The leadership team is approachable and generally open to suggestions. They provide guidance when needed and give employees the opportunity to learn and take on new responsibilities.",
    "title": "[Leadership · Positive] What do you like best about the leadership team?"
+  },
+  "m_9f015037d90752b3": {
+   "app": "",
+   "author": "Amiit m.",
+   "date": "2024-02-15",
+   "id": "m_9f015037d90752b3",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: Scalability is one of most notable qualities of this software application.The scheduling software has evolved with our company, easily meeting our needs as data volume and user count have expanded. | Cons: Even while most of the functions of the user interface are straightforward, certain team members needed further training to effectively utilize them.",
+   "title": "Incredible Software Solution."
+  },
+  "m_a03964b5cf4ac374": {
+   "app": "",
+   "author": "Sanket G.",
+   "date": "2024-03-25",
+   "id": "m_a03964b5cf4ac374",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: Managers have found Altametrics Inventory Pro to be a reliable and effective tool.Its merits include its centralized storage sites, offline capabilities, and comprehensive inventory counts. Team communication gains a human touch from the ChitChat function. | Cons: Altametrics meets all our organization requirements hence nothing to dislike.",
+   "title": "An excellent software for dependable management assistance!"
+  },
+  "m_a08409bcca69b3b5": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-08-25",
+   "id": "m_a08409bcca69b3b5",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The interview process was straightforward and well organized. The discussions were relevant to the role, and I got a good understanding of the team and the work.",
+   "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
+  "m_a1032b7c1ca7a5f9": {
+   "app": "",
+   "author": "Igor K.",
+   "date": "2024-09-19",
+   "id": "m_a1032b7c1ca7a5f9",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: It increases productivity and increases production volumes because it improves financial profitability while minimizing employee management costs. | Pros: The solution has significantly reduced our labor costs by streamlining human resource management. It streamlines processes, automates tasks, and increases efficiency, so we can achieve the same results with fewer resources or in less time. Reducing unnecessary labor costs reduces overall costs and increases our financial efficiency and sustainability. This improvement not only increases productivity, but also reduces management costs associated with labor. | Cons: It's hard to find admin settings.",
+   "title": "Methods for reducing labor costs and increasing management efficiency"
   },
   "m_a3e97ee1a4b3d631": {
    "app": "",
@@ -23490,6 +24465,76 @@
    "text": "What is the best part of working at the company? The best part is getting real ownership of features and working with a supportive team that’s easy to collaborate with. What is the most stressful part about working at the company? The most stressful part is handling shifting priorities and tight deadlines during releases.",
    "title": "Comfortable workplace with helpful team members"
   },
+  "m_a49e80e3f0f12ae4": {
+   "app": "",
+   "author": "Sham C.",
+   "date": "2026-04-29",
+   "id": "m_a49e80e3f0f12ae4",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "Altametrics integrates well into the enterprise restaurant ecosystem. Managers use it to manage labor goals and food forecasting. More efficient user interface could speed up tasks performed by power users. Strong Operationally Labor & Forecasting Solution that we have recieved. It's very feasible for us for our organization use to manage all at one place.",
+   "title": "Altametrics Integrates Seamlessly for Labor Goals and Food Forecasting"
+  },
+  "m_a4db92753eefcda0": {
+   "app": "",
+   "author": "Ashley M.",
+   "date": "2019-06-11",
+   "id": "m_a4db92753eefcda0",
+   "platform": "Software Advice",
+   "rating": 1.0,
+   "text": "Comments: Absolutely nothing. The old black and white system we had was easier to train, and learn. | Pros: I can change the colors on my background | Cons: Absolutely everything. My payroll is off, my inventory is weird, it's redundant. Also, if you have an issue like I have today, with it prompting me to post payroll a week before I need to, it will not let me over ride so I can do what I need to today. I am stuck on Monday purgatory. Yes I called IT, that's how I know there is no way to over ride. This system is absolutely horrible, save yourself the money. But a monkey with an abacus.",
+   "title": "This system is horrible"
+  },
+  "m_a7c3d8cd1c37c626": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2021-07-09",
+   "id": "m_a7c3d8cd1c37c626",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Cheap greedy owner bad product",
+   "title": "[Compensation · Constructive] Why do you feel undervalued and what would make you feel better about your compensation?"
+  },
+  "m_a82afdc0b0258500": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-08-25",
+   "id": "m_a82afdc0b0258500",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "They are approachable, open to ideas, and generally supportive when you need guidance or help with work.",
+   "title": "[Leadership · Positive] What do you like best about the leadership team?"
+  },
+  "m_a8323470f21ae839": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2021-11-03",
+   "id": "m_a8323470f21ae839",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "New CEO who cares about the workforce and knows how to listen to constructive criticism",
+   "title": "[Environment · Constructive] What needs to change to make the company culture better?"
+  },
+  "m_a8c68d95fbdf5721": {
+   "app": "",
+   "author": "Client Support Specialist, Costa Mesa, CA",
+   "date": "2026-11-25",
+   "id": "m_a8c68d95fbdf5721",
+   "platform": "Glassdoor",
+   "rating": 5.0,
+   "text": "Pros: I've had a decent experience working at Altametrics. The role involves regular communication with clients, understanding their problems, and coordinating with internal teams to get things resolved. It has helped me improve my communication and problem-solving skills. The work can be challenging at times, but it also gives you a chance to learn through real situations. | Cons: Workload can increase during busy periods.",
+   "title": "Decent experience with growth"
+  },
+  "m_a8ee849bb1f3fe87": {
+   "app": "",
+   "author": "Sales, Costa Mesa, CA",
+   "date": "2026-11-12",
+   "id": "m_a8ee849bb1f3fe87",
+   "platform": "Glassdoor",
+   "rating": 1.0,
+   "text": "Pros: If you are an entry level worker or this is your 1st job out of college, it may be ok for 1 year or less but its not a \"real company\" with an engaged CEO etc. The CEO is not engaged and not what you would call \"looked up to\". This company was a good place to work 20 years ago but its software is old, the culture is toxic, there is no on-boarding or training and layoffs all the time. There is a core group of 3 people who have been there 10+ years who are Indian-American like the owners, but no one else lasts, even the head of HR was fired when I was there. | Cons: 1. No direction and strategy for the business with a CEO who shows ups PT as he also owns restaurants. This company has made customers angry and you will not get call backs or respect from current clients 2. New software (POS &amp; Accounting) is targeting SMB and people selling it are on commission or put in impossible positions to succeed with zero support. 3. You will have to self-fund what you do. Need business cards? Go get them done and pay for it yourself. | Advice: Find a Private Equity partner and sell the business.",
+   "title": "Toxic culture with old technology &amp; high-turn over"
+  },
   "m_a9cfa11339804d19": {
    "app": "",
    "author": "Client Support Specialist, Costa Mesa, CA",
@@ -23509,6 +24554,26 @@
    "rating": 5.0,
    "text": "The easy-to-do business and approach to implementation. Realistic go-live dates and consistently good adoption among the operations teams. The existing legacy reporting features should be updated. Better labor management and food forecasts that result in better cost control and operations execution.",
    "title": "Easy Implementation and Realistic Go-Lives Drive Strong Team Adoption"
+  },
+  "m_ae0f2b6375c36fe5": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2021-07-09",
+   "id": "m_ae0f2b6375c36fe5",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "CEO is the cultural creator. He is toxic and rules from fear. Hires extra only to fire many. High turnover",
+   "title": "[Environment · Constructive] What needs to change to make the company culture better?"
+  },
+  "m_afafc77c9f5762cf": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-08-05",
+   "id": "m_afafc77c9f5762cf",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The team has a good mix of experience and a positive attitude, which makes it easier to handle projects and achieve goals.",
+   "title": "[Team · Positive] What are some of the best things about your team?"
   },
   "m_b0178816c8ce4494": {
    "app": "",
@@ -23540,6 +24605,56 @@
    "text": "Comments: My overall experience has been wonderful, and I'm so glad a friend of mine showed me Altametrics! It makes my day-to-day easier as well as my employee's days. We love being able to keep track of everything and making sure we are organized. | Pros: I love being able to do everything from scheduling to inventory on any device. I love that I can also check in on everything while I am away from my business. It makes it easier to schedule shifts without constant communication. The app also promotes collaboration among crew members with punch visibility. | Cons: I have had a few loading issues here and there, but nothing major to worry about. It's always fixed promptly!",
    "title": "Fantastic Experience"
   },
+  "m_b13e601da9cc3645": {
+   "app": "",
+   "author": "",
+   "date": "2024-04-01",
+   "id": "m_b13e601da9cc3645",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: Our business recently deployed Scheduling TimeClock, and it has had a big impact. Our timekeeping procedures have been simplified by this user-friendly software, making it simple for administrators and staff. | Cons: i don't have any issue with altametrics as of now and is working well for me.",
+   "title": "Easy communication and scheduling!"
+  },
+  "m_b20d922876427022": {
+   "app": "",
+   "author": "Client Support Specialist, Costa Mesa, CA",
+   "date": "2026-03-02",
+   "id": "m_b20d922876427022",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "The training process was structured, and senior team members were always available when I needed guidance. I appreciated that the company emphasizes product knowledge and continuous learning. Over time, I became more confident handling escalations and complex tickets independently.",
+   "title": "Working at Altametrics as a Client Support Specialist has been a solid professional experience"
+  },
+  "m_b2502389f98a6832": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-08-05",
+   "id": "m_b2502389f98a6832",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The best part about the compensation package is that it is competitive and aligned with the responsibilities of the role.",
+   "title": "[Compensation · Positive] What is the best part about your compensation package?"
+  },
+  "m_b2c5c7db727e2c55": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-09-09",
+   "id": "m_b2c5c7db727e2c55",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "There’s a good level of trust given to employees to handle their work and take ownership of what they’re working",
+   "title": "[Leadership · Positive] What do you like best about the leadership team?"
+  },
+  "m_b366e410d124ec01": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-10-12",
+   "id": "m_b366e410d124ec01",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The leadership team focuses on business growth and gives employees the opportunity to take responsibility for their work.",
+   "title": "[Leadership · Positive] What do you like best about the leadership team?"
+  },
   "m_b402e06da252c91d": {
    "app": "",
    "author": "Anonymous",
@@ -23559,6 +24674,16 @@
    "rating": null,
    "text": "The work environment is friendly and comfortable. People are approachable, teamwork is encouraged, and there is a good opportunity to learn and grow while working.",
    "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
+  },
+  "m_b4e231238502244c": {
+   "app": "",
+   "author": "iOS Developer, Costa Mesa, CA",
+   "date": "2026-04-06",
+   "id": "m_b4e231238502244c",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "What is the best part of working at the company? The best part is getting real ownership of features and working with a supportive team that’s easy to collaborate with. What is the most stressful part about working at the company? The most stressful part is handling shifting priorities and tight deadlines during releases.",
+   "title": "Comfortable workplace with helpful team members"
   },
   "m_b6730d25760fced6": {
    "app": "",
@@ -23589,6 +24714,36 @@
    "rating": null,
    "text": "I appreciated that the process felt more like a discussion rather than just a formal evaluation.",
    "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
+  "m_b7f0b142ae0e9bdd": {
+   "app": "",
+   "author": "Client Support Specialist, Costa Mesa, CA",
+   "date": "2026-09-22",
+   "id": "m_b7f0b142ae0e9bdd",
+   "platform": "Glassdoor",
+   "rating": 5.0,
+   "text": "Pros: The team is helpful, and there is a good opportunity to understand how restaurant technology works from a client’s perspective. The role gives you a lot of practical experience and helps you become more confident in dealing with different types of situations | Cons: The workload can be demanding during busy periods",
+   "title": "Good place to gain experience in client support"
+  },
+  "m_b9f0eea4d9004f2b": {
+   "app": "",
+   "author": "Product Dept",
+   "date": "2026-11-04",
+   "id": "m_b9f0eea4d9004f2b",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The leadership team is approachable and generally open to suggestions. They provide guidance when needed and give employees the opportunity to learn and take on new responsibilities.",
+   "title": "[Leadership · Positive] What do you like best about the leadership team?"
+  },
+  "m_ba477136167d4d8c": {
+   "app": "",
+   "author": "Product Manager",
+   "date": "2026-09-18",
+   "id": "m_ba477136167d4d8c",
+   "platform": "Glassdoor",
+   "rating": 1.0,
+   "text": "Pros: No pros. I got a free t shirt that I now use as a gym shirt | Cons: Everything. Management was terrible and office culture was at an all time low",
+   "title": "Terrible management"
   },
   "m_bce92356bb7080d7": {
    "app": "",
@@ -23630,6 +24785,46 @@
    "text": "I enjoy working with my team, and the projects keep me engaged. There are busy periods, but the work is organized, and I’ve found it to be a stable place to wor",
    "title": "[Overall · Positive] Briefly describe your overall experience at your company"
   },
+  "m_bfdce59d84809ac3": {
+   "app": "",
+   "author": "Trupen P.",
+   "date": "2024-02-29",
+   "id": "m_bfdce59d84809ac3",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: The app's manager features are robust, covering everything from shift approvals to real-time labor alerts. Crew members enjoy the easy-to-use interface for scheduling, chatting, and syncing. | Cons: So far this tool delivers great performance hence no downside to highlight.",
+   "title": "Exceptional scheduling powerhouse!"
+  },
+  "m_c169f4ffa23aaeb9": {
+   "app": "",
+   "author": "Sanket G.",
+   "date": "2024-03-25",
+   "id": "m_c169f4ffa23aaeb9",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: Managers have found Altametrics Inventory Pro to be a reliable and effective tool.Its merits include its centralized storage sites, offline capabilities, and comprehensive inventory counts. Team communication gains a human touch from the ChitChat function. | Cons: Altametrics meets all our organization requirements hence nothing to dislike.",
+   "title": "An excellent software for dependable management assistance!"
+  },
+  "m_c29b73c5f318e4d2": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-09-09",
+   "id": "m_c29b73c5f318e4d2",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I like that the culture feels practical and team-oriented, and there’s usually a good level of support when you need i",
+   "title": "[Environment · Positive] What is most positive about the culture and environment at your company?"
+  },
+  "m_c2a9dcd3c64227f1": {
+   "app": "",
+   "author": "Martha B.",
+   "date": "2020-10-06",
+   "id": "m_c2a9dcd3c64227f1",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: I’ve been using it for years now and compared to other software we’ve tried, (Hot Schedules ) | Pros: Ease of use. Easy to teach. Sales projections and fairly accurate. Everything is rolled into the same site. | Cons: The only thing I don’t like is that we hide hourly wage. I don’t feel that anyone with access should be able to access wages. This causes so many problems in our organization. It should be limited to General Managers & Supervisors.",
+   "title": "Worth while"
+  },
   "m_c2cfa152b8f84f96": {
    "app": "",
    "author": "Anonymous",
@@ -23660,6 +24855,16 @@
    "text": "I enjoy working with talented colleagues who are always willing to help.",
    "title": "[Outlook · Positive] What makes you most happy at work?"
   },
+  "m_c5b9a57bb780a14c": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-09-09",
+   "id": "m_c5b9a57bb780a14c",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The work is practical, the team is helpful, and there’s a decent amount of learning through day-to-day projects. Like any workplace, there are busy periods, but overall I’m comfortable with the work and t",
+   "title": "[Overall · Positive] Briefly describe your overall experience at your company"
+  },
   "m_c600378637af1f6d": {
    "app": "",
    "author": "Product Dept",
@@ -23670,6 +24875,16 @@
    "text": "I enjoy the opportunity to contribute to meaningful projects, solve challenges, and see the impact of my work.",
    "title": "[Outlook · Positive] What makes you most happy at work?"
   },
+  "m_c7455b95ccf794ed": {
+   "app": "",
+   "author": "Client Support Specialist, Costa Mesa, CA",
+   "date": "2026-02-03",
+   "id": "m_c7455b95ccf794ed",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "Working at Altametrics as a Client Support Executive has been a valuable experience for me, especially in terms of professional growth and industry exposure. The role gives hands-on experience working with clients and understanding real-world business needs, particularly in the restaurant and retail technology space.",
+   "title": "Productive Workplace with a Strong Learning Curve"
+  },
   "m_c7a6fe5a4b57cd7e": {
    "app": "",
    "author": "IT Dept",
@@ -23679,6 +24894,16 @@
    "rating": null,
    "text": "As there is always room for improvement i think company should expand its industrial outlook to compete growing market.",
    "title": "[Outlook · Constructive] What would you most like to see improved at your company?"
+  },
+  "m_caa6731b7df204e8": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2021-11-03",
+   "id": "m_caa6731b7df204e8",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "No raises, no 401, no concern for employees with families",
+   "title": "[Compensation · Constructive] Why do you feel undervalued and what would make you feel better about your compensation?"
   },
   "m_cb53fc800284f807": {
    "app": "",
@@ -23730,6 +24955,16 @@
    "text": "Altametrics offers great opportunities for professional development. As a Business Analyst, I was able to take on more challenging projects and grow my skills quickly.",
    "title": "Good Place for Career Growth and Teamwork"
   },
+  "m_d1559565b933cc94": {
+   "app": "",
+   "author": "Badry K.",
+   "date": "2024-02-29",
+   "id": "m_d1559565b933cc94",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: This app covers all bases for both managers and crew members. Managing the store schedule, approving requests, chatting with the team - it's all seamless. The crew benefits from the convenience of viewing, offering, and swapping shifts, as well as syncing the schedule to their calendars. A must-have app for any business! | Cons: Everything works perfectly with this tool and I therefore lack anything to complain.",
+   "title": "Effortless scheduling and communication!"
+  },
   "m_d2ac0fe02010c78e": {
    "app": "",
    "author": "Sanket G.",
@@ -23770,6 +25005,16 @@
    "text": "It's a very great infrastructure to work with Altametrics, where they have provided us number of custom integration and product management options that add to much value for us. All are working very quick and easy and haven't any hassle yet. They have given very optimistic solution that boost our daily day to day activity and create a infra to collab with our all staff and managers at one place without getting any issues.",
    "title": "Great Infrastructure with Valuable Custom Integrations"
   },
+  "m_d55909400dc6e61d": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-07-20",
+   "id": "m_d55909400dc6e61d",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Leadership team is retired and is busy managing the restaurants they also own. The technology is old and being taken over my R365, Crunchtime, Intuit and various AI ERP's. The leadership team who is also the owner & CEO is 1/2 retired and only comes to office 3 days a week for a few hours.",
+   "title": "[Leadership · Constructive] What does the leadership team need to get better at?"
+  },
   "m_d7b40fa257e95a2a": {
    "app": "",
    "author": "Cloud Engineer, Costa Mesa, CA",
@@ -23780,6 +25025,16 @@
    "text": "The work primarily focuses on cloud infrastructure, deployment management, system monitoring, and maintaining the reliability of production environments.",
    "title": "Stable work environment with a collaborative engineering team"
   },
+  "m_d8715083dec610ae": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-09-09",
+   "id": "m_d8715083dec610ae",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I liked that the questions were mostly relevant to the role and focused on practical skills rather than just theory.",
+   "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
   "m_da0af743001522e5": {
    "app": "",
    "author": "Leahya W.",
@@ -23789,6 +25044,16 @@
    "rating": 4.0,
    "text": "Pros: Altametrics is relatively easy to use for restaurant purposes, however, it requires installing two separate apps in order to inventory and schedule. It’s also not visually interesting at all. | Cons: I disliked that in order to use Altametrics it required separate apps for inventory and scheduling instead of making it a singular, multifaceted tool.",
    "title": "Decent product, boring interface"
+  },
+  "m_dc07363a45086b82": {
+   "app": "",
+   "author": "Troy P.",
+   "date": "2024-02-29",
+   "id": "m_dc07363a45086b82",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: This app provides vital insights for managers making business decisions. Real-time KPI tracking and store-wise ranking are commendable.The Daily Activity Report's detailed time data is beneficial.Display settings customization adds control. | Cons: Some improvements in user guidance are needed.",
+   "title": "Managerial Hub of Control!"
   },
   "m_dc2221a1c6fe1b43": {
    "app": "",
@@ -23810,6 +25075,16 @@
    "text": "No raises, no 401, no concern for employees with families",
    "title": "[Compensation · Constructive] Why do you feel undervalued and what would make you feel better about your compensation?"
   },
+  "m_dc8304c7ceb476aa": {
+   "app": "",
+   "author": "IT Dept",
+   "date": "2020-02-27",
+   "id": "m_dc8304c7ceb476aa",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "As there is always room for improvement i think company should expand its industrial outlook to compete growing market.",
+   "title": "[Outlook · Constructive] What would you most like to see improved at your company?"
+  },
   "m_ddfe512dacb39b19": {
    "app": "",
    "author": "Amiit m.",
@@ -23829,6 +25104,26 @@
    "rating": 5.0,
    "text": "Comments: $undefined | Pros: This app simplifies punch management for managers. Real-time labor alerts and the ability to view Clocked In employees are great features. | Cons: There's room for improvement in the user interface",
    "title": "Efficient Punch Management!"
+  },
+  "m_e153c269094582f4": {
+   "app": "",
+   "author": "Software Developer, Costa Mesa, CA",
+   "date": "2026-10-12",
+   "id": "m_e153c269094582f4",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "I am currently working at Altametrics, and my experience has been good so far. There is always something new to learn, and I have got the chance to work on different things related to software development. The work keeps me engaged, and I have learned a lot while working here.",
+   "title": "A positive work experience overall"
+  },
+  "m_e34acb7827fc5612": {
+   "app": "",
+   "author": "Operations Dept",
+   "date": "2017-04-21",
+   "id": "m_e34acb7827fc5612",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Back stabbing company with terrible products and upset customers.",
+   "title": "[Outlook · Constructive] What's going wrong and how can it be improved?"
   },
   "m_e3ec54336f154668": {
    "app": "",
@@ -23850,6 +25145,46 @@
    "text": "Pros: I've had a decent experience working at Altametrics. The role involves regular communication with clients, understanding their problems, and coordinating with internal teams to get things resolved. It has helped me improve my communication and problem-solving skills. The work can be challenging at times, but it also gives you a chance to learn through real situations. | Cons: Workload can increase during busy periods.",
    "title": "Decent experience with growth"
   },
+  "m_e50299df000aaa2d": {
+   "app": "",
+   "author": "Java Developer, Costa Mesa, CA",
+   "date": "2026-01-20",
+   "id": "m_e50299df000aaa2d",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "The work was mostly backend development using Java, and I got to work on real features and APIs that were actually used in production. That part was good because it helped me understand how things work in a real system, not just theory.",
+   "title": "Decent place to work and learn as a Java developer"
+  },
+  "m_e65f18f978d5508b": {
+   "app": "",
+   "author": "Harley P.",
+   "date": "2024-09-23",
+   "id": "m_e65f18f978d5508b",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: My overall experience has been wonderful, and I'm so glad a friend of mine showed me Altametrics! It makes my day-to-day easier as well as my employee's days. We love being able to keep track of everything and making sure we are organized. | Pros: I love being able to do everything from scheduling to inventory on any device. I love that I can also check in on everything while I am away from my business. It makes it easier to schedule shifts without constant communication. The app also promotes collaboration among crew members with punch visibility. | Cons: I have had a few loading issues here and there, but nothing major to worry about. It's always fixed promptly!",
+   "title": "Fantastic Experience"
+  },
+  "m_e868e8611ca721ea": {
+   "app": "",
+   "author": "Client Support Specialist, Costa Mesa, CA",
+   "date": "2026-06-22",
+   "id": "m_e868e8611ca721ea",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "Pros: Supportive team, learning opportunities, professional growth, exposure to clients.",
+   "title": "Productive workplace with good learning opportunities"
+  },
+  "m_e919250027adf994": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-07-16",
+   "id": "m_e919250027adf994",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The company provides a collaborative work environment where employees are encouraged to learn and take ownership of their projects.",
+   "title": "[Leadership · Positive] What do you like best about the leadership team?"
+  },
   "m_e9dd9ef563c02a68": {
    "app": "",
    "author": "Troy P.",
@@ -23870,6 +25205,16 @@
    "text": "Pros: Altametrics is relatively easy to use for restaurant purposes, however, it requires installing two separate apps in order to inventory and schedule. It’s also not visually interesting at all. | Cons: I disliked that in order to use Altametrics it required separate apps for inventory and scheduling instead of making it a singular, multifaceted tool.",
    "title": "Decent product, boring interface"
   },
+  "m_ea2f4a39b76207ee": {
+   "app": "",
+   "author": "Kendra M.",
+   "date": "2026-05-01",
+   "id": "m_ea2f4a39b76207ee",
+   "platform": "G2",
+   "rating": 3.5,
+   "text": "Robost program with lots of options to make a great back office system based on your needs. Configurable sections that you can add and remove as needed. Doesn't always link the easiest to your point of sale. We used altametrics for a back office system from HRM, Food, Reporting and Sales.",
+   "title": "Robust, Configurable Back Office"
+  },
   "m_eafd8a9b8123a967": {
    "app": "",
    "author": "Engineering Dept",
@@ -23879,6 +25224,16 @@
    "rating": null,
    "text": "I liked that the questions were mostly relevant to the role and focused on practical skills rather than just theory.",
    "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
+  "m_eb5080456229d231": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-09-09",
+   "id": "m_eb5080456229d231",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The team is easy to work with and people are willing to help when you run into a problem. I also like that there’s good knowledge sharing, and everyone generally works together to get things don",
+   "title": "[Team · Positive] What are some of the best things about your team?"
   },
   "m_ec666da207b856d4": {
    "app": "",
@@ -23900,6 +25255,26 @@
    "text": "What is the best part of working at the company? The work culture was professional, and there was good exposure to real-time projects and product releases. Team members were helpful, and communication was open, which made daily work more efficient and less stressful. What is the most stressful part about working at the company? sometimes pace became quite fast.",
    "title": "Strong Professional Experience with Collaborative and Product-Focused Work Culture"
   },
+  "m_edc169a951f71cf4": {
+   "app": "",
+   "author": "QA Engineer, Costa Mesa, CA",
+   "date": "2026-05-21",
+   "id": "m_edc169a951f71cf4",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "What is the best part of working at the company? The work culture was professional, and there was good exposure to real-time projects and product releases. Team members were helpful, and communication was open, which made daily work more efficient and less stressful. What is the most stressful part about working at the company? sometimes pace became quite fast.",
+   "title": "Strong Professional Experience with Collaborative and Product-Focused Work Culture"
+  },
+  "m_ee6a08f7e787d992": {
+   "app": "",
+   "author": "Alvin W.",
+   "date": "2026-04-24",
+   "id": "m_ee6a08f7e787d992",
+   "platform": "G2",
+   "rating": 5.0,
+   "text": "Altametrics is a platform that integrates ordering, forecasting, and inventory tracking. The system offers clear insights into food cost performance and supports recipe-based inventory. For smaller teams, advanced reporting options may seem overwhelming. Guesswork in ordering and manual inventory tracking are replaced by Altametrics. This lowers waste, increases inventory accuracy, and improves leadership's understanding of food costs.",
+   "title": "Altametrics Delivers Clear Food Cost Insights with Integrated Ordering and Inventory"
+  },
   "m_ee900449b70e76a7": {
    "app": "",
    "author": "Engineering Dept",
@@ -23909,6 +25284,46 @@
    "rating": null,
    "text": "Team members are supportive, and there are plenty of opportunities to learn new technologies and develop professionally.",
    "title": "[Team · Positive] What are some of the best things about your team?"
+  },
+  "m_ef7c94f9c74554a5": {
+   "app": "",
+   "author": "Client Support Specialist, Costa Mesa, CA",
+   "date": "2026-09-22",
+   "id": "m_ef7c94f9c74554a5",
+   "platform": "Indeed",
+   "rating": 5.0,
+   "text": "The company gives you the opportunity to work directly with clients and understand their day-to-day challenges. Over time, I developed strong experience in client communication, issue resolution, troubleshooting, and handling escalations.",
+   "title": "Good learning experience with opportunities to grow"
+  },
+  "m_efeadff7235d1c9f": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2022-05-28",
+   "id": "m_efeadff7235d1c9f",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Because they dont pay well and be wfirs sicks",
+   "title": "[Compensation · Constructive] Why do you feel undervalued and what would make you feel better about your compensation?"
+  },
+  "m_f1df98ef34d63499": {
+   "app": "",
+   "author": "Hikmet K.",
+   "date": "2024-02-29",
+   "id": "m_f1df98ef34d63499",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: $undefined | Pros: Managing our store has never been smoother. The manager features like approving shifts, managing punches, and real-time labor alerts are invaluable. Crew members appreciate the ease of offering and swapping shifts, syncing schedules to their calendars, and the efficient ChitChat feature. Five stars without a doubt! | Cons: Potential for further user interface enhancement.",
+   "title": "Exceptional app for streamlined scheduling."
+  },
+  "m_f1f1439cf29ef8c3": {
+   "app": "",
+   "author": "Ambrecia M.",
+   "date": "2023-07-23",
+   "id": "m_f1f1439cf29ef8c3",
+   "platform": "Software Advice",
+   "rating": 4.0,
+   "text": "Comments: $undefined | Pros: I love the time clock feature and time request off because I can instead of speaking it out of my mouth what days I want off I can go through the app to do it. | Cons: The updates I really hate that it needs a two step authentication for it.",
+   "title": "Best time clock app"
   },
   "m_f3ac65e7b1472f46": {
    "app": "",
@@ -23920,6 +25335,26 @@
    "text": "The company provides a collaborative work environment where employees are encouraged to learn and take ownership of their projects.",
    "title": "[Leadership · Positive] What do you like best about the leadership team?"
   },
+  "m_f3e218076906b2c3": {
+   "app": "",
+   "author": "Saikumar B.",
+   "date": "2024-02-29",
+   "id": "m_f3e218076906b2c3",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: This app has made managing our inventory an effortless experience.The app's features for inventory control, variance checks, and offline counting are superb. All storage locations in one place and the detailed inventory counts provide a thorough understanding. ChitChat adds a personal touch to team communication. | Cons: Delete chat feature is not available in the chitchat.",
+   "title": "A solid 5-star app!"
+  },
+  "m_f43522534c0725a4": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-10-12",
+   "id": "m_f43522534c0725a4",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The interview process was straightforward, and the discussions helped me understand the role and the kind of work I would be doing.",
+   "title": "[Interviews · Positive] What did you like most about the interview process?"
+  },
   "m_f43ad3431cb7e4db": {
    "app": "",
    "author": "Operations Dept",
@@ -23929,6 +25364,16 @@
    "rating": null,
    "text": "Vision without execution. Projects and strategies executed 70%",
    "title": "[Leadership · Constructive] What does the leadership team need to get better at?"
+  },
+  "m_f53cfe928559b9e2": {
+   "app": "",
+   "author": "Anonymous",
+   "date": "2026-09-22",
+   "id": "m_f53cfe928559b9e2",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "I enjoy solving client issues and knowing that I’ve been able to help someone. It’s also satisfying when the team works together and we get things resolved smoot",
+   "title": "[Outlook · Positive] What makes you most happy at work?"
   },
   "m_f58d5c4d54caa73b": {
    "app": "",
@@ -23950,6 +25395,16 @@
    "text": "Cheap greedy owner bad product",
    "title": "[Compensation · Constructive] Why do you feel undervalued and what would make you feel better about your compensation?"
   },
+  "m_f604a58c8e0951f0": {
+   "app": "",
+   "author": "Priyanka J.",
+   "date": "2024-02-12",
+   "id": "m_f604a58c8e0951f0",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: Our team is loving the ease of scheduling with this app. The approval processes are quick, and the chat feature keeps everyone connected. A real asset to our business. | Cons: However, user interface is generally intuitive, some team members required additional training to fully leverage all features.",
+   "title": "Effective Scheduling Tool."
+  },
   "m_f6afb11b96a23cf2": {
    "app": "",
    "author": "Badry K.",
@@ -23970,6 +25425,36 @@
    "text": "Ive heard that our products are subpar and our service is unethical. Customers deserve better",
    "title": "[Outlook · Constructive] What's going wrong and how can it be improved?"
   },
+  "m_f6f5a0f704a2d299": {
+   "app": "",
+   "author": "Angie F.",
+   "date": "2025-09-15",
+   "id": "m_f6f5a0f704a2d299",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Comments: My experience with Altametrics has been mostly positive. I’ve found it especially helpful with scheduling—employees can quickly see their shifts, make requests, or swap through the app, which saves me time and avoids confusion. The inventory features have also made it easier to keep track of food usage and costs, helping me cut down on waste. I appreciate the labor analytics because they give me a clearer picture of staffing needs and help me make better scheduling decisions. The dashboards are simple to understand and provide a quick overview of operations. Overall, Altametrics has helped streamline daily management, improve communication with staff, and given me tools to control costs while keeping things more organized. | Pros: Altametrics is a helpful tool for restaurant operations, especially if you value efficiency and organization. You might like how simple it makes scheduling—employees can view shifts, swap, or request time off through the mobile app, saving managers time and reducing confusion. The inventory features help track usage and costs, making it easier to control waste and improve margins. The labor analytics provide clear insights into staffing needs, helping you avoid over- or under-scheduling. The system’s dashboards are straightforward and give you a good snapshot of your restaurant’s performance. For busy kitchens, Altametrics can streamline day-to-day management, improve communication with staff, and provide data that supports better decision-making, ultimately boosting both productivity and cost control. | Cons: It was a bit difficult to get it started, it is glitchy at times and Smaller operations or very thin staffing may find it overkill or may struggle with getting the full value, particularly if they encounter bugs or lack internal support for managing the software.",
+   "title": "Altametrics-streamline things!"
+  },
+  "m_f72330a7a9fd34a5": {
+   "app": "",
+   "author": "Badry K.",
+   "date": "2024-02-29",
+   "id": "m_f72330a7a9fd34a5",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: This app covers all bases for both managers and crew members. Managing the store schedule, approving requests, chatting with the team - it's all seamless. The crew benefits from the convenience of viewing, offering, and swapping shifts, as well as syncing the schedule to their calendars. A must-have app for any business! | Cons: Everything works perfectly with this tool and I therefore lack anything to complain.",
+   "title": "Effortless scheduling and communication!"
+  },
+  "m_f7817d48f1ae8dc5": {
+   "app": "",
+   "author": "Trupen P.",
+   "date": "2024-02-29",
+   "id": "m_f7817d48f1ae8dc5",
+   "platform": "Software Advice",
+   "rating": 5.0,
+   "text": "Pros: The app's manager features are robust, covering everything from shift approvals to real-time labor alerts. Crew members enjoy the easy-to-use interface for scheduling, chatting, and syncing. | Cons: So far this tool delivers great performance hence no downside to highlight.",
+   "title": "Exceptional scheduling powerhouse!"
+  },
   "m_f9a28adacfc93592": {
    "app": "",
    "author": "Priyanka J.",
@@ -23988,6 +25473,16 @@
    "platform": "Comparably",
    "rating": null,
    "text": "The team has a good mix of experience and a positive attitude, which makes it easier to handle projects and achieve goals.",
+   "title": "[Team · Positive] What are some of the best things about your team?"
+  },
+  "m_fa6b3e2a01262b71": {
+   "app": "",
+   "author": "Engineering Dept",
+   "date": "2026-10-12",
+   "id": "m_fa6b3e2a01262b71",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "The team is helpful, and people are generally willing to support each other when needed. It’s good to work with people who share knowledge and help get things don",
    "title": "[Team · Positive] What are some of the best things about your team?"
   },
   "m_fb5d3dc7fed3bfaf": {
@@ -24010,6 +25505,16 @@
    "text": "Pros: I love the time clock feature and time request off because I can instead of speaking it out of my mouth what days I want off I can go through the app to do it. | Cons: The updates I really hate that it needs a two step authentication for it.",
    "title": "Best time clock app"
   },
+  "m_fcf4fa505544ee13": {
+   "app": "",
+   "author": "Operations Dept",
+   "date": "2017-04-21",
+   "id": "m_fcf4fa505544ee13",
+   "platform": "Comparably",
+   "rating": null,
+   "text": "Vision without execution. Projects and strategies executed 70%",
+   "title": "[Leadership · Constructive] What does the leadership team need to get better at?"
+  },
   "m_fe90abd43e43fce9": {
    "app": "",
    "author": "Tina D.",
@@ -24025,7 +25530,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-09T09:40:32Z",
+   "last_success": "2026-12-09T09:49:25Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24037,7 +25542,7 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-09T09:40:32Z",
+   "last_success": "2026-12-09T09:49:25Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24048,8 +25553,8 @@
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
-   "fetched": 134,
-   "last_success": "2026-12-09T09:40:35Z",
+   "fetched": 50,
+   "last_success": "2026-12-09T09:49:26Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24061,7 +25566,7 @@
   "App Store · Altametrics Schedules": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-09T09:40:31Z",
+   "last_success": "2026-12-09T09:49:24Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -24126,11 +25631,14 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 276,
-   "last_success": "2026-12-09T09:40:32Z",
+   "last_success": "2026-12-09T09:49:24Z",
    "ok": true,
    "source": "auto",
    "summary": {
+    "installs_label": "50,000+",
+    "min_installs": 50000,
     "rating": 4.65,
+    "real_installs": 79853,
     "total_ratings": 400,
     "total_reviews": 165
    }
@@ -24138,11 +25646,14 @@
   "Google Play · Altametrics DAR": {
    "error": "",
    "fetched": 153,
-   "last_success": "2026-12-09T09:40:32Z",
+   "last_success": "2026-12-09T09:49:25Z",
    "ok": true,
    "source": "auto",
    "summary": {
+    "installs_label": "50,000+",
+    "min_installs": 50000,
     "rating": 4.79,
+    "real_installs": 80374,
     "total_ratings": 1012,
     "total_reviews": 111
    }
@@ -24150,11 +25661,14 @@
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-09T09:40:35Z",
+   "last_success": "2026-12-09T09:49:26Z",
    "ok": true,
    "source": "auto",
    "summary": {
+    "installs_label": "10,000+",
+    "min_installs": 10000,
     "rating": 4.79,
+    "real_installs": 39250,
     "total_ratings": 627,
     "total_reviews": 64
    }
@@ -24162,11 +25676,14 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-09T09:40:31Z",
+   "last_success": "2026-12-09T09:49:24Z",
    "ok": true,
    "source": "auto",
    "summary": {
+    "installs_label": "100,000+",
+    "min_installs": 100000,
     "rating": 4.77,
+    "real_installs": 482717,
     "total_ratings": 8447,
     "total_reviews": 746
    }
