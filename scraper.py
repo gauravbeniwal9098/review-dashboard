@@ -11,13 +11,17 @@ Rules:
 """
 import csv
 import datetime as dt
+import glob
 import hashlib
 import json
 import os
+import re
 import traceback
 
 import requests
 from google_play_scraper import app as gp_app, reviews as gp_reviews, Sort
+
+import store_downloads
 
 # ---------------- CONFIG ----------------
 COMPANY_NAME = "Altametrics"
@@ -41,6 +45,7 @@ DB_FILE = "reviews_database.json"
 MANUAL_CSV = "manual_reviews.csv"
 WEB_CSV = "web_reviews.csv"          # laptop wala web_scraper_local.py yeh file bharta hai
 WEB_STATUS = "web_status.json"
+MANUAL_DOWNLOADS = "manual_downloads.csv"  # App Store downloads (App Store Connect se) haath se
 OUT_HTML = "index.html"
 OUT_CSV = "all_reviews.csv"
 TEMPLATE = "dashboard_template.html"
@@ -81,6 +86,9 @@ def fetch_google_play(app_name, pkg):
         "rating": round(float(info.get("score") or 0), 2),
         "total_ratings": info.get("ratings"),
         "total_reviews": info.get("reviews"),
+        "installs_label": info.get("installs"),        # jaise "100,000+"
+        "min_installs": info.get("minInstalls"),
+        "real_installs": info.get("realInstalls"),     # Google ka andaaza (exact nahi)
     }
     return reviews, summary
 
@@ -148,10 +156,11 @@ def load_csv_reviews(path):
                 rating = None
             text = (row.get("text") or "").strip()
             title = (row.get("title") or "").strip()
+            app_name = (row.get("app") or "").strip()
             by_platform.setdefault(platform, []).append({
-                "id": "m_" + make_id(platform, date, title, text[:80]),
+                "id": "m_" + make_id(platform, app_name, date, title, text[:80]),
                 "platform": platform,
-                "app": "",
+                "app": app_name,
                 "author": (row.get("author") or "").strip(),
                 "title": title,
                 "rating": rating,
@@ -183,6 +192,89 @@ def save_db(db):
     os.replace(tmp, DB_FILE)
 
 
+UPLOAD_DIR = "review_uploads"
+
+
+def _sig(r):
+    """Ek hi review do jagah se aaye (auto + upload) to pehchaanne ke liye."""
+    t = re.sub(r"\W+", " ", (r.get("text") or r.get("title") or "").lower()).strip()[:100]
+    return (r.get("platform"), r.get("app") or "", t)
+
+
+def merge_dedup(db, reviews):
+    """Upload kiye reviews jodta hai, lekin jo pehle se (auto se) hain unhe dobara nahi."""
+    seen = {_sig(r): rid for rid, r in db["reviews"].items()}
+    added = 0
+    for r in reviews:
+        sig = _sig(r)
+        if not sig[2]:
+            continue
+        old = seen.get(sig)
+        if old and old != r["id"]:
+            continue
+        if r["id"] not in db["reviews"]:
+            added += 1
+        db["reviews"][r["id"]] = r
+        seen[sig] = r["id"]
+    return added
+
+
+def _read_any_csv(path):
+    with open(path, "rb") as f:
+        raw = f.read()
+    if raw[:2] in (b"\xff\xfe", b"\xfe\xff"):
+        text = raw.decode("utf-16")
+    else:
+        text = raw.decode("utf-8-sig", errors="replace")
+    return list(csv.DictReader(text.splitlines()))
+
+
+def load_uploaded_reviews():
+    """Play Console se download ki review files (reviews_<package>_YYYYMM.csv) ya
+    hamare template wali CSV, jo repo mein ya review_uploads/ folder mein daali gayi hon."""
+    pkg_to_app = {a["android"]: a["name"] for a in APPS if a.get("android")}
+    paths = sorted(glob.glob("reviews_*.csv") + glob.glob(os.path.join(UPLOAD_DIR, "*.csv")))
+    out = []
+    for path in paths:
+        try:
+            rows = _read_any_csv(path)
+        except Exception as e:
+            print(f"  ! {path} padh nahi paya: {e}")
+            continue
+        if not rows:
+            continue
+        cols = {k.strip().lower(): k for k in rows[0].keys() if k}
+        found = 0
+        if "star rating" in cols and "package name" in cols:          # Google Play export
+            for r in rows:
+                g = lambda name: (r.get(cols.get(name, ""), "") or "").strip()
+                text, title = g("review text"), g("review title")
+                if not (text or title):
+                    continue                                          # sirf stars, text nahi
+                pkg = g("package name")
+                date = g("review submit date and time")[:10]
+                try:
+                    dt.date.fromisoformat(date)
+                    rating = float(g("star rating"))
+                except ValueError:
+                    continue
+                app_name = pkg_to_app.get(pkg, pkg)
+                out.append({"id": "gpx_" + make_id(pkg, g("review submit millis since epoch"), text[:80]),
+                            "platform": "Google Play", "app": app_name,
+                            "author": ", ".join(x for x in (g("device"), g("reviewer language")) if x),
+                            "title": title, "rating": rating, "date": date, "text": text})
+                found += 1
+        elif "platform" in cols and "date" in cols:                   # hamara simple template
+            for plat, rs in load_csv_reviews(path).items():
+                out.extend(rs)
+                found += len(rs)
+        else:
+            print(f"  ! {path}: format pehchaana nahi (Play Console export ya template chahiye)")
+            continue
+        print(f"  UPLOAD {path}: {found} reviews")
+    return out
+
+
 def merge(db, reviews):
     added = 0
     for r in reviews:
@@ -192,6 +284,54 @@ def merge(db, reviews):
             added += 1
         db["reviews"][r["id"]] = r
     return added
+
+
+def record_downloads(db):
+    """Har din Google Play ka installs count save karta hai, taaki date range mein badhat nikal sakein."""
+    hist = db.setdefault("downloads", {})
+    today = dt.date.today().isoformat()
+    for key, st in db["status"].items():
+        if not key.startswith("Google Play · ") or not st.get("ok"):
+            continue
+        n = (st.get("summary") or {}).get("real_installs")
+        if n:
+            hist.setdefault(key, {})[today] = int(n)
+
+
+def load_manual_downloads():
+    """manual_downloads.csv: week_start,week_end (YYYY-MM-DD), app, store, downloads.
+    Purani 'month' (YYYY-MM) wali lines bhi chalti hain."""
+    rows = []
+    if not os.path.exists(MANUAL_DOWNLOADS):
+        return rows
+    with open(MANUAL_DOWNLOADS, newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            start = (r.get("week_start") or "").strip()
+            end = (r.get("week_end") or "").strip()
+            month = (r.get("month") or "").strip()
+            label = start or month
+            if not label or label.startswith("#"):
+                continue
+            try:
+                if start:
+                    s_d = dt.date.fromisoformat(start)
+                    e_d = dt.date.fromisoformat(end) if end else s_d + dt.timedelta(days=6)
+                else:
+                    y, m = (int(x) for x in month.split("-"))
+                    s_d = dt.date(y, m, 1)
+                    e_d = (dt.date(y + (m == 12), m % 12 + 1, 1) - dt.timedelta(days=1))
+            except ValueError:
+                print(f"  ! {MANUAL_DOWNLOADS}: galat date '{label}' (YYYY-MM-DD chahiye), row skip")
+                continue
+            try:
+                n = int(str(r.get("downloads") or "").replace(",", "").strip())
+            except ValueError:
+                print(f"  ! {MANUAL_DOWNLOADS}: {label} ka downloads number nahi hai, row skip")
+                continue
+            rows.append({"start": s_d.isoformat(), "end": e_d.isoformat(),
+                         "app": (r.get("app") or "").strip(),
+                         "store": (r.get("store") or "App Store").strip(), "downloads": n})
+    return rows
 
 
 def migrate_old_db(db):
@@ -236,6 +376,11 @@ def write_outputs(db):
         "generated": now_iso(),
         "status": db["status"],
         "reviews": reviews,
+        "apps": [a["name"] for a in APPS],
+        "downloads": db.get("downloads", {}),
+        "downloads_manual": load_manual_downloads(),
+        "store_daily": db.get("store_daily", {}),
+        "downloads_status": db.get("downloads_status", {}),
     }
     data_json = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     with open(TEMPLATE, encoding="utf-8") as f:
@@ -256,10 +401,15 @@ def main():
             run_source(db, f"App Store · {a['name']}", fetch_app_store, a["name"], str(a["ios"]))
 
     for platform, rows in load_csv_reviews(MANUAL_CSV).items():
-        added = merge(db, rows)
-        db["status"][platform] = {"ok": True, "source": "manual", "last_success": now_iso(),
-                                  "error": "", "fetched": len(rows)}
+        added = merge_dedup(db, rows)
+        if platform not in ("Google Play", "App Store"):
+            db["status"][platform] = {"ok": True, "source": "manual", "last_success": now_iso(),
+                                      "error": "", "fetched": len(rows)}
         print(f"  CSV {platform}: {len(rows)} rows, {added} new")
+
+    uploaded = load_uploaded_reviews()
+    if uploaded:
+        print(f"  UPLOAD total: {merge_dedup(db, uploaded)} naye reviews jude")
 
     for platform, rows in load_csv_reviews(WEB_CSV).items():
         added = merge(db, rows)
@@ -272,6 +422,8 @@ def main():
         except ValueError:
             print(f"  ! {WEB_STATUS} padh nahi paya")
 
+    record_downloads(db)
+    store_downloads.sync(db, APPS)
     save_db(db)
     write_outputs(db)
     print(f"=== Done: {len(db['reviews'])} total reviews in database ===")
