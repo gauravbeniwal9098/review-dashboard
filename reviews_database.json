@@ -113489,22 +113489,26 @@
   "Google Play · Altametrics Clock": {
    "2026-12-09": 79853,
    "2026-12-10": 79853,
-   "2026-12-11": 79861
+   "2026-12-11": 79861,
+   "2026-12-12": 79865
   },
   "Google Play · Altametrics DAR": {
    "2026-12-09": 80395,
    "2026-12-10": 80395,
-   "2026-12-11": 80416
+   "2026-12-11": 80416,
+   "2026-12-12": 80422
   },
   "Google Play · Altametrics Inventory Pro": {
    "2026-12-09": 39250,
    "2026-12-10": 39255,
-   "2026-12-11": 39271
+   "2026-12-11": 39271,
+   "2026-12-12": 39286
   },
   "Google Play · Altametrics Schedules": {
    "2026-12-09": 482717,
    "2026-12-10": 482789,
-   "2026-12-11": 482920
+   "2026-12-11": 482920,
+   "2026-12-12": 482981
   }
  },
  "downloads_status": {},
@@ -133609,6 +133613,16 @@
    "text": "Checking key figures on my phone makes routine business reviews more convenient.",
    "title": "Makes Reviews More Convenient"
   },
+  "ios_14895828004": {
+   "app": "Altametrics Schedules",
+   "author": "Bevvvcdfd",
+   "date": "2026-12-10",
+   "id": "ios_14895828004",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Great",
+   "title": "Service"
+  },
   "ios_1786000653": {
    "app": "Altametrics Schedules",
    "author": "Your boy, blue",
@@ -139034,7 +139048,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 487,
-   "last_success": "2026-12-11T16:46:22Z",
+   "last_success": "2026-12-12T15:47:47Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -139045,20 +139059,20 @@
   },
   "App Store · Altametrics DAR": {
    "error": "",
-   "fetched": 180,
-   "last_success": "2026-12-11T16:46:23Z",
+   "fetched": 181,
+   "last_success": "2026-12-12T15:47:49Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.8,
-    "total_ratings": 4105,
+    "total_ratings": 4106,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 134,
-   "last_success": "2026-12-11T16:46:24Z",
+   "last_success": "2026-12-12T15:47:50Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -139069,13 +139083,13 @@
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 442,
-   "last_success": "2026-12-11T16:46:19Z",
+   "fetched": 443,
+   "last_success": "2026-12-12T15:47:45Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.69,
-    "total_ratings": 18805,
+    "total_ratings": 18824,
     "total_reviews": null
    }
   },
@@ -139135,14 +139149,14 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 276,
-   "last_success": "2026-12-11T16:46:19Z",
+   "last_success": "2026-12-12T15:47:46Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.65,
-    "real_installs": 79861,
+    "real_installs": 79865,
     "total_ratings": 400,
     "total_reviews": 165
    }
@@ -139150,14 +139164,14 @@
   "Google Play · Altametrics DAR": {
    "error": "",
    "fetched": 152,
-   "last_success": "2026-12-11T16:46:22Z",
+   "last_success": "2026-12-12T15:47:48Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.79,
-    "real_installs": 80416,
+    "real_installs": 80422,
     "total_ratings": 1011,
     "total_reviews": 106
    }
@@ -139165,14 +139179,14 @@
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-11T16:46:23Z",
+   "last_success": "2026-12-12T15:47:49Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "10,000+",
     "min_installs": 10000,
     "rating": 4.75,
-    "real_installs": 39271,
+    "real_installs": 39286,
     "total_ratings": 629,
     "total_reviews": 64
    }
@@ -139180,15 +139194,15 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-11T16:46:16Z",
+   "last_success": "2026-12-12T15:47:44Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "100,000+",
     "min_installs": 100000,
     "rating": 4.78,
-    "real_installs": 482920,
-    "total_ratings": 8459,
+    "real_installs": 482981,
+    "total_ratings": 8461,
     "total_reviews": 746
    }
   },
