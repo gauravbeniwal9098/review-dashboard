@@ -1,10 +1,4 @@
 Date,"Device acquisition (New devices, Per interval, Daily): United States",Notes
-"Dec 10, 2021",204,
-"Dec 11, 2021",235,
-"Dec 12, 2021",256,
-"Dec 13, 2021",287,Rollout of release: Started rollout of 36 (4.6) at 100%.
-"Dec 14, 2021",264,
-"Dec 15, 2021",224,
 "Dec 16, 2021",264,
 "Dec 17, 2021",260,
 "Dec 18, 2021",236,
@@ -1822,4 +1816,10 @@ Date,"Device acquisition (New devices, Per interval, Daily): United States",Note
 "Dec 4, 2026",119,
 "Dec 5, 2026",89,
 "Dec 6, 2026",98,
-"Dec 7, 2026",116,
+"Dec 7, 2026",117,
+"Dec 8, 2026",93,
+"Dec 9, 2026",96,
+"Dec 10, 2026",115,
+"Dec 11, 2026",103,
+"Dec 12, 2026",77,
+"Dec 13, 2026",71,
