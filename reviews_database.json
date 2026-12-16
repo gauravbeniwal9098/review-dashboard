@@ -131735,7 +131735,8 @@
    "2026-12-12": 79865,
    "2026-12-13": 79865,
    "2026-12-14": 79873,
-   "2026-12-15": 79873
+   "2026-12-15": 79873,
+   "2026-12-16": 79875
   },
   "Google Play · Altametrics DAR": {
    "2026-12-09": 80395,
@@ -131744,7 +131745,8 @@
    "2026-12-12": 80422,
    "2026-12-13": 80431,
    "2026-12-14": 80434,
-   "2026-12-15": 80434
+   "2026-12-15": 80434,
+   "2026-12-16": 80444
   },
   "Google Play · Altametrics Inventory Pro": {
    "2026-12-09": 39250,
@@ -131753,7 +131755,8 @@
    "2026-12-12": 39286,
    "2026-12-13": 39286,
    "2026-12-14": 39293,
-   "2026-12-15": 39293
+   "2026-12-15": 39293,
+   "2026-12-16": 39301
   },
   "Google Play · Altametrics Schedules": {
    "2026-12-09": 482717,
@@ -131762,7 +131765,8 @@
    "2026-12-12": 482981,
    "2026-12-13": 482981,
    "2026-12-14": 483116,
-   "2026-12-15": 483116
+   "2026-12-15": 483116,
+   "2026-12-16": 483209
   }
  },
  "downloads_status": {},
@@ -131805,6 +131809,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "Altimetric is a useful and easy-to-use app for checking altitude and getting helpful information about your surroundings. The interface is simple, the readings are convenient to access, and it can be especially handy for hiking, traveling, and outdoor activities. Overall, a practical app that does what it’s designed to do. ⭐⭐⭐⭐⭐",
+   "title": ""
+  },
+  "gp_00e69e8b-03cb-4865-a362-8f089bf746ac": {
+   "app": "Altametrics Schedules",
+   "author": "Grace Larson",
+   "date": "2026-12-15",
+   "id": "gp_00e69e8b-03cb-4865-a362-8f089bf746ac",
+   "platform": "Google Play",
+   "rating": 1,
+   "text": "if the app actually worked and if i didnt always get the \"not authorized to have access to the app\", it would be higher, especially getting no help on why i get that message each time i try logging in, like genuinely fix it",
    "title": ""
   },
   "gp_0127f942-c825-4df7-8651-e669f9940d8e": {
@@ -141209,7 +141223,7 @@
   },
   "gp_ffd1a0c0-8250-40d3-97af-7ec5eb4dc509": {
    "app": "Altametrics Clock",
-   "author": "Arooj Yaseen Khaani",
+   "author": "Arooj Yaseen",
    "date": "2026-07-31",
    "id": "gp_ffd1a0c0-8250-40d3-97af-7ec5eb4dc509",
    "platform": "Google Play",
@@ -151887,6 +151901,16 @@
    "text": "Great",
    "title": "Service"
   },
+  "ios_14911762438": {
+   "app": "Altametrics Schedules",
+   "author": "❤️ sammyslots",
+   "date": "2026-12-14",
+   "id": "ios_14911762438",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Awesome",
+   "title": "Awesome"
+  },
   "ios_1786000653": {
    "app": "Altametrics Schedules",
    "author": "Your boy, blue",
@@ -157311,8 +157335,8 @@
  "status": {
   "App Store · Altametrics Clock": {
    "error": "",
-   "fetched": 487,
-   "last_success": "2026-12-15T20:36:12Z",
+   "fetched": 50,
+   "last_success": "2026-12-16T12:40:16Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157323,37 +157347,37 @@
   },
   "App Store · Altametrics DAR": {
    "error": "",
-   "fetched": 181,
-   "last_success": "2026-12-15T20:36:13Z",
+   "fetched": 0,
+   "last_success": "2026-12-16T12:40:17Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.8,
-    "total_ratings": 4108,
+    "total_ratings": 4109,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
-   "fetched": 134,
-   "last_success": "2026-12-15T20:36:14Z",
+   "fetched": 100,
+   "last_success": "2026-12-16T12:40:19Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.68,
-    "total_ratings": 1460,
+    "total_ratings": 1463,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 443,
-   "last_success": "2026-12-15T20:36:10Z",
+   "fetched": 100,
+   "last_success": "2026-12-16T12:40:15Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.69,
-    "total_ratings": 18862,
+    "total_ratings": 18875,
     "total_reviews": null
    }
   },
@@ -157413,61 +157437,61 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 276,
-   "last_success": "2026-12-15T20:36:10Z",
+   "last_success": "2026-12-16T12:40:16Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.65,
-    "real_installs": 79873,
+    "real_installs": 79875,
     "total_ratings": 400,
     "total_reviews": 165
    }
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 151,
-   "last_success": "2026-12-15T20:36:12Z",
+   "fetched": 148,
+   "last_success": "2026-12-16T12:40:17Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.79,
-    "real_installs": 80434,
-    "total_ratings": 1011,
-    "total_reviews": 105
+    "real_installs": 80444,
+    "total_ratings": 1008,
+    "total_reviews": 104
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-15T20:36:13Z",
+   "last_success": "2026-12-16T12:40:18Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "10,000+",
     "min_installs": 10000,
     "rating": 4.75,
-    "real_installs": 39293,
-    "total_ratings": 631,
+    "real_installs": 39301,
+    "total_ratings": 632,
     "total_reviews": 64
    }
   },
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-15T20:36:08Z",
+   "last_success": "2026-12-16T12:40:15Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "100,000+",
     "min_installs": 100000,
     "rating": 4.77,
-    "real_installs": 483116,
-    "total_ratings": 8474,
-    "total_reviews": 748
+    "real_installs": 483209,
+    "total_ratings": 8476,
+    "total_reviews": 749
    }
   },
   "Indeed": {
