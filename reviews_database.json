@@ -131736,7 +131736,8 @@
    "2026-12-13": 79865,
    "2026-12-14": 79873,
    "2026-12-15": 79873,
-   "2026-12-16": 79875
+   "2026-12-16": 79875,
+   "2026-12-17": 79875
   },
   "Google Play · Altametrics DAR": {
    "2026-12-09": 80395,
@@ -131746,7 +131747,8 @@
    "2026-12-13": 80431,
    "2026-12-14": 80434,
    "2026-12-15": 80434,
-   "2026-12-16": 80444
+   "2026-12-16": 80444,
+   "2026-12-17": 80444
   },
   "Google Play · Altametrics Inventory Pro": {
    "2026-12-09": 39250,
@@ -131756,7 +131758,8 @@
    "2026-12-13": 39286,
    "2026-12-14": 39293,
    "2026-12-15": 39293,
-   "2026-12-16": 39301
+   "2026-12-16": 39301,
+   "2026-12-17": 39301
   },
   "Google Play · Altametrics Schedules": {
    "2026-12-09": 482717,
@@ -131766,7 +131769,8 @@
    "2026-12-13": 482981,
    "2026-12-14": 483116,
    "2026-12-15": 483116,
-   "2026-12-16": 483209
+   "2026-12-16": 483209,
+   "2026-12-17": 483209
   }
  },
  "downloads_status": {},
@@ -133629,6 +133633,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "easy to login.",
+   "title": ""
+  },
+  "gp_301c870c-72cf-4a83-a3d1-b4235c11b649": {
+   "app": "Altametrics Schedules",
+   "author": "Kristy Pair",
+   "date": "2026-12-16",
+   "id": "gp_301c870c-72cf-4a83-a3d1-b4235c11b649",
+   "platform": "Google Play",
+   "rating": 1,
+   "text": "It was working fine til today. every time i try to login it saids something went wrong. Please relogin and try again.",
    "title": ""
   },
   "gp_304c8036-b7e8-4a47-b96f-86fcfb8b8c0e": {
@@ -157335,8 +157349,8 @@
  "status": {
   "App Store · Altametrics Clock": {
    "error": "",
-   "fetched": 50,
-   "last_success": "2026-12-16T12:40:16Z",
+   "fetched": 0,
+   "last_success": "2026-12-17T07:30:35Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157347,20 +157361,20 @@
   },
   "App Store · Altametrics DAR": {
    "error": "",
-   "fetched": 0,
-   "last_success": "2026-12-16T12:40:17Z",
+   "fetched": 50,
+   "last_success": "2026-12-17T07:30:37Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.8,
-    "total_ratings": 4109,
+    "total_ratings": 4110,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
-   "fetched": 100,
-   "last_success": "2026-12-16T12:40:19Z",
+   "fetched": 0,
+   "last_success": "2026-12-17T07:30:39Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157371,13 +157385,13 @@
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 100,
-   "last_success": "2026-12-16T12:40:15Z",
+   "fetched": 0,
+   "last_success": "2026-12-17T07:30:35Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.69,
-    "total_ratings": 18875,
+    "total_ratings": 18880,
     "total_reviews": null
    }
   },
@@ -157437,7 +157451,7 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 276,
-   "last_success": "2026-12-16T12:40:16Z",
+   "last_success": "2026-12-17T07:30:35Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157452,7 +157466,7 @@
   "Google Play · Altametrics DAR": {
    "error": "",
    "fetched": 148,
-   "last_success": "2026-12-16T12:40:17Z",
+   "last_success": "2026-12-17T07:30:36Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157460,14 +157474,14 @@
     "min_installs": 50000,
     "rating": 4.79,
     "real_installs": 80444,
-    "total_ratings": 1008,
+    "total_ratings": 1009,
     "total_reviews": 104
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-16T12:40:18Z",
+   "last_success": "2026-12-17T07:30:39Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157482,15 +157496,15 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-16T12:40:15Z",
+   "last_success": "2026-12-17T07:30:34Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "100,000+",
     "min_installs": 100000,
-    "rating": 4.77,
+    "rating": 4.76,
     "real_installs": 483209,
-    "total_ratings": 8476,
+    "total_ratings": 8480,
     "total_reviews": 749
    }
   },
