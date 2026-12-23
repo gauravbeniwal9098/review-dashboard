@@ -156749,6 +156749,16 @@
    "text": "Comments: $undefined | Pros: The app's manager features are robust, covering everything from shift approvals to real-time labor alerts. Crew members enjoy the easy-to-use interface for scheduling, chatting, and syncing. | Cons: So far this tool delivers great performance hence no downside to highlight.",
    "title": "Exceptional scheduling powerhouse!"
   },
+  "m_c04e0b6d92c3e6e2": {
+   "app": "",
+   "author": "Katrina, None in US",
+   "date": "2024-09-22",
+   "id": "m_c04e0b6d92c3e6e2",
+   "platform": "Capterra",
+   "rating": 5.0,
+   "text": "Comments: Goodbye, timecard! My manager just had me download this today. The format is very low-key, non-distracting, easy to navigate. With in-app tutorials, contact, FAQ, this invaluable business resource just eliminated a whole tree from my boss's mom and pop restaurant! I'm not manager material yet, but I could navigate this whole tool untutored. There's an additional pade for branded apps from the creator. I'm off to get the 'Never forget your schedule app'. | Pros: Non-distracting easy to navigate interface or menu layout and design. | Cons: Would like to see this for self-employed, multiple jobs, DIY folks.",
+   "title": "Easy to navigate interface"
+  },
   "m_c169f4ffa23aaeb9": {
    "app": "",
    "author": "Sanket G.",
@@ -157484,7 +157494,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-23T09:35:57Z",
+   "last_success": "2026-12-23T09:40:51Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157496,7 +157506,7 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 50,
-   "last_success": "2026-12-23T09:35:58Z",
+   "last_success": "2026-12-23T09:40:52Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157508,7 +157518,7 @@
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 50,
-   "last_success": "2026-12-23T09:35:58Z",
+   "last_success": "2026-12-23T09:40:53Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157520,7 +157530,7 @@
   "App Store · Altametrics Schedules": {
    "error": "",
    "fetched": 50,
-   "last_success": "2026-12-23T09:35:56Z",
+   "last_success": "2026-12-23T09:40:51Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157533,7 +157543,7 @@
    "error": "",
    "fetched": 5,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-15T10:06:37Z",
+   "last_success": "2026-12-23T09:40:23Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -157543,11 +157553,11 @@
    }
   },
   "Comparably": {
-   "error": "",
+   "error": "RuntimeError: Page khula par reviews nahi pehchaane gaye (page title: 'Altametrics Reviews: Employee Ratings | Comparably'). Snapshot: snapshots\\Comparably.html",
    "fetched": 53,
-   "last_attempt": "2026-10-14T12:32:15Z",
+   "last_attempt": "2026-12-23T09:40:23Z",
    "last_success": "2026-12-15T10:06:37Z",
-   "ok": true,
+   "ok": false,
    "source": "laptop",
    "summary": {
     "participants": 338,
@@ -157560,7 +157570,7 @@
   "G2": {
    "error": "",
    "fetched": 10,
-   "last_success": "2026-12-15T10:06:37Z",
+   "last_success": "2026-12-23T09:40:23Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -157573,7 +157583,7 @@
    "error": "",
    "fetched": 5,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-15T10:06:37Z",
+   "last_success": "2026-12-23T09:40:23Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -157585,7 +157595,7 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 275,
-   "last_success": "2026-12-23T09:35:57Z",
+   "last_success": "2026-12-23T09:40:51Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157600,7 +157610,7 @@
   "Google Play · Altametrics DAR": {
    "error": "",
    "fetched": 146,
-   "last_success": "2026-12-23T09:35:57Z",
+   "last_success": "2026-12-23T09:40:52Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157615,7 +157625,7 @@
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-23T09:35:58Z",
+   "last_success": "2026-12-23T09:40:52Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157630,7 +157640,7 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-23T09:35:56Z",
+   "last_success": "2026-12-23T09:40:50Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157645,7 +157655,7 @@
   "Indeed": {
    "error": "",
    "fetched": 20,
-   "last_success": "2026-12-15T10:06:37Z",
+   "last_success": "2026-12-23T09:40:23Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -157658,7 +157668,7 @@
    "error": "",
    "fetched": 25,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-15T10:06:37Z",
+   "last_success": "2026-12-23T09:40:23Z",
    "ok": true,
    "source": "laptop",
    "summary": {
@@ -157671,7 +157681,7 @@
    "error": "",
    "fetched": 0,
    "last_attempt": "2026-10-13T15:26:03Z",
-   "last_success": "2026-12-15T10:06:37Z",
+   "last_success": "2026-12-23T09:40:23Z",
    "ok": true,
    "source": "laptop",
    "summary": {
