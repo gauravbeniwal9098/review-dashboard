@@ -131742,7 +131742,8 @@
    "2026-12-19": 79893,
    "2026-12-20": 79917,
    "2026-12-21": 79919,
-   "2026-12-22": 79921
+   "2026-12-22": 79921,
+   "2026-12-23": 79924
   },
   "Google Play · Altametrics DAR": {
    "2026-12-09": 80395,
@@ -131758,7 +131759,8 @@
    "2026-12-19": 80479,
    "2026-12-20": 80495,
    "2026-12-21": 80495,
-   "2026-12-22": 80516
+   "2026-12-22": 80516,
+   "2026-12-23": 80525
   },
   "Google Play · Altametrics Inventory Pro": {
    "2026-12-09": 39250,
@@ -131774,7 +131776,8 @@
    "2026-12-19": 39346,
    "2026-12-20": 39363,
    "2026-12-21": 39363,
-   "2026-12-22": 39381
+   "2026-12-22": 39381,
+   "2026-12-23": 39395
   },
   "Google Play · Altametrics Schedules": {
    "2026-12-09": 482717,
@@ -131790,7 +131793,8 @@
    "2026-12-19": 483378,
    "2026-12-20": 483568,
    "2026-12-21": 483628,
-   "2026-12-22": 483688
+   "2026-12-22": 483688,
+   "2026-12-23": 483741
   }
  },
  "downloads_status": {},
@@ -132735,6 +132739,16 @@
    "text": "Altametrics Clock is a robust time tracking solution designed for businesses, offering features like employee scheduling, attendance monitoring, and payroll integration. Its user-friendly interface streamlines operations, though occasional issues with syncing may arise.",
    "title": ""
   },
+  "gp_17ad0443-5560-48b1-af19-63403fb1fe74": {
+   "app": "Altametrics DAR",
+   "author": "Lauren Bell",
+   "date": "2026-12-21",
+   "id": "gp_17ad0443-5560-48b1-af19-63403fb1fe74",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Altametrics DAR allows you to track sales, staffing needs, and much more, providing you with the tools you need to make informed business decisions..💯💯",
+   "title": ""
+  },
   "gp_17eb5a2b-5bb3-4646-852e-0cc3e19e9df6": {
    "app": "Altametrics DAR",
    "author": "Bart Dittman",
@@ -133405,6 +133419,16 @@
    "text": "Worst app",
    "title": ""
   },
+  "gp_27798214-20e0-4355-b148-748e006c614f": {
+   "app": "Altametrics DAR",
+   "author": "Marshall King mk",
+   "date": "2026-12-21",
+   "id": "gp_27798214-20e0-4355-b148-748e006c614f",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Manage your daily tasks and records with ease, using a simple interface that keeps everything organized.......",
+   "title": ""
+  },
   "gp_278c8016-51ea-4fb8-bf30-bd11c2ff4400": {
    "app": "Altametrics Schedules",
    "author": "colin munro",
@@ -133983,6 +134007,16 @@
    "platform": "Google Play",
    "rating": 3,
    "text": "Excellent app for this device",
+   "title": ""
+  },
+  "gp_3930862f-d415-4658-a908-4037e2cc72c1": {
+   "app": "Altametrics DAR",
+   "author": "James Smith",
+   "date": "2026-12-21",
+   "id": "gp_3930862f-d415-4658-a908-4037e2cc72c1",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Manage sales and staff without complications\"",
    "title": ""
   },
   "gp_39f55759-276c-4577-8793-2712c792f4a1": {
@@ -157429,8 +157463,8 @@
  "status": {
   "App Store · Altametrics Clock": {
    "error": "",
-   "fetched": 487,
-   "last_success": "2026-12-22T07:43:35Z",
+   "fetched": 0,
+   "last_success": "2026-12-23T07:32:02Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157441,8 +157475,8 @@
   },
   "App Store · Altametrics DAR": {
    "error": "",
-   "fetched": 181,
-   "last_success": "2026-12-22T07:43:36Z",
+   "fetched": 0,
+   "last_success": "2026-12-23T07:32:03Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157453,25 +157487,25 @@
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
-   "fetched": 134,
-   "last_success": "2026-12-22T07:43:37Z",
+   "fetched": 0,
+   "last_success": "2026-12-23T07:32:13Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.68,
-    "total_ratings": 1476,
+    "total_ratings": 1481,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 400,
-   "last_success": "2026-12-22T07:43:34Z",
+   "fetched": 0,
+   "last_success": "2026-12-23T07:32:01Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.68,
-    "total_ratings": 19026,
+    "total_ratings": 19049,
     "total_reviews": null
    }
   },
@@ -157530,45 +157564,45 @@
   },
   "Google Play · Altametrics Clock": {
    "error": "",
-   "fetched": 276,
-   "last_success": "2026-12-22T07:43:34Z",
+   "fetched": 275,
+   "last_success": "2026-12-23T07:32:02Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
-    "rating": 4.65,
-    "real_installs": 79921,
-    "total_ratings": 400,
-    "total_reviews": 165
+    "rating": 4.63,
+    "real_installs": 79924,
+    "total_ratings": 399,
+    "total_reviews": 164
    }
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 141,
-   "last_success": "2026-12-22T07:43:36Z",
+   "fetched": 144,
+   "last_success": "2026-12-23T07:32:03Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.81,
-    "real_installs": 80516,
-    "total_ratings": 1006,
-    "total_reviews": 104
+    "real_installs": 80525,
+    "total_ratings": 1008,
+    "total_reviews": 107
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-22T07:43:36Z",
+   "last_success": "2026-12-23T07:32:12Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "10,000+",
     "min_installs": 10000,
     "rating": 4.76,
-    "real_installs": 39381,
+    "real_installs": 39395,
     "total_ratings": 634,
     "total_reviews": 64
    }
@@ -157576,15 +157610,15 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-22T07:43:33Z",
+   "last_success": "2026-12-23T07:32:01Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "100,000+",
     "min_installs": 100000,
-    "rating": 4.74,
-    "real_installs": 483688,
-    "total_ratings": 8502,
+    "rating": 4.75,
+    "real_installs": 483741,
+    "total_ratings": 8504,
     "total_reviews": 750
    }
   },
