@@ -131748,7 +131748,8 @@
    "2026-12-25": 79928,
    "2026-12-26": 79931,
    "2026-12-27": 79931,
-   "2026-12-28": 79933
+   "2026-12-28": 79933,
+   "2026-12-29": 79937
   },
   "Google Play · Altametrics DAR": {
    "2026-12-09": 80395,
@@ -131770,7 +131771,8 @@
    "2026-12-25": 80555,
    "2026-12-26": 80564,
    "2026-12-27": 80567,
-   "2026-12-28": 80580
+   "2026-12-28": 80580,
+   "2026-12-29": 80580
   },
   "Google Play · Altametrics Inventory Pro": {
    "2026-12-09": 39250,
@@ -131792,7 +131794,8 @@
    "2026-12-25": 39422,
    "2026-12-26": 39431,
    "2026-12-27": 39434,
-   "2026-12-28": 39436
+   "2026-12-28": 39436,
+   "2026-12-29": 39441
   },
   "Google Play · Altametrics Schedules": {
    "2026-12-09": 482717,
@@ -131814,7 +131817,8 @@
    "2026-12-25": 483854,
    "2026-12-26": 483910,
    "2026-12-27": 483946,
-   "2026-12-28": 483980
+   "2026-12-28": 483980,
+   "2026-12-29": 484049
   }
  },
  "downloads_status": {},
@@ -133147,6 +133151,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "A helpful tool for managing employee schedules and organizing daily shifts.👍",
+   "title": ""
+  },
+  "gp_1f561a1f-c15e-48af-b8ee-f439a4670f9a": {
+   "app": "Altametrics DAR",
+   "author": "Dream Chaser",
+   "date": "2026-12-28",
+   "id": "gp_1f561a1f-c15e-48af-b8ee-f439a4670f9a",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Tracking sales performance is much easier with Altametrics DAR. A valuable tool for understanding daily business results*",
    "title": ""
   },
   "gp_1fc309dc-1cd5-445f-bf27-54bc23da4efa": {
@@ -157714,7 +157728,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-28T08:29:55Z",
+   "last_success": "2026-12-29T08:36:31Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157726,36 +157740,36 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-28T08:29:56Z",
+   "last_success": "2026-12-29T08:36:32Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.8,
-    "total_ratings": 4121,
+    "total_ratings": 4122,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-28T08:29:56Z",
+   "last_success": "2026-12-29T08:36:32Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.68,
-    "total_ratings": 1488,
+    "total_ratings": 1489,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 0,
-   "last_success": "2026-12-28T08:29:54Z",
+   "fetched": 100,
+   "last_success": "2026-12-29T08:36:30Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.68,
-    "total_ratings": 19100,
+    "total_ratings": 19114,
     "total_reviews": null
    }
   },
@@ -157815,22 +157829,22 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 275,
-   "last_success": "2026-12-28T08:29:55Z",
+   "last_success": "2026-12-29T08:36:31Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.63,
-    "real_installs": 79933,
+    "real_installs": 79937,
     "total_ratings": 399,
     "total_reviews": 164
    }
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 151,
-   "last_success": "2026-12-28T08:29:55Z",
+   "fetched": 149,
+   "last_success": "2026-12-29T08:36:31Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157839,20 +157853,20 @@
     "rating": 4.83,
     "real_installs": 80580,
     "total_ratings": 1016,
-    "total_reviews": 113
+    "total_reviews": 111
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-28T08:29:56Z",
+   "last_success": "2026-12-29T08:36:32Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "10,000+",
     "min_installs": 10000,
     "rating": 4.76,
-    "real_installs": 39436,
+    "real_installs": 39441,
     "total_ratings": 634,
     "total_reviews": 64
    }
@@ -157860,15 +157874,15 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-28T08:29:54Z",
+   "last_success": "2026-12-29T08:36:30Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "100,000+",
     "min_installs": 100000,
     "rating": 4.75,
-    "real_installs": 483980,
-    "total_ratings": 8520,
+    "real_installs": 484049,
+    "total_ratings": 8522,
     "total_reviews": 750
    }
   },
