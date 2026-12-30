@@ -131749,7 +131749,8 @@
    "2026-12-26": 79931,
    "2026-12-27": 79931,
    "2026-12-28": 79933,
-   "2026-12-29": 79937
+   "2026-12-29": 79937,
+   "2026-12-30": 79942
   },
   "Google Play · Altametrics DAR": {
    "2026-12-09": 80395,
@@ -131772,7 +131773,8 @@
    "2026-12-26": 80564,
    "2026-12-27": 80567,
    "2026-12-28": 80580,
-   "2026-12-29": 80580
+   "2026-12-29": 80580,
+   "2026-12-30": 80586
   },
   "Google Play · Altametrics Inventory Pro": {
    "2026-12-09": 39250,
@@ -131795,7 +131797,8 @@
    "2026-12-26": 39431,
    "2026-12-27": 39434,
    "2026-12-28": 39436,
-   "2026-12-29": 39441
+   "2026-12-29": 39441,
+   "2026-12-30": 39447
   },
   "Google Play · Altametrics Schedules": {
    "2026-12-09": 482717,
@@ -131818,7 +131821,8 @@
    "2026-12-26": 483910,
    "2026-12-27": 483946,
    "2026-12-28": 483980,
-   "2026-12-29": 484049
+   "2026-12-29": 484049,
+   "2026-12-30": 484102
   }
  },
  "downloads_status": {},
@@ -133335,7 +133339,7 @@
   },
   "gp_229eeadb-caa8-41ec-8128-231a33f21c46": {
    "app": "Altametrics Schedules",
-   "author": "eliza Beth",
+   "author": "Sidra Khan",
    "date": "2026-10-15",
    "id": "gp_229eeadb-caa8-41ec-8128-231a33f21c46",
    "platform": "Google Play",
@@ -138253,6 +138257,16 @@
    "text": "Altametrics is a great platform for managing restaurant operations efficiently. I really like how it simplifies scheduling, employee management, inventory tracking, and reporting in one place. The features are easy to use and help save time while keeping daily operations organized. Overall, a very useful and reliable tool for restaurant management!",
    "title": ""
   },
+  "gp_ae489d89-fb2e-4129-a0c9-0e8861202137": {
+   "app": "Altametrics DAR",
+   "author": "Newton Bush",
+   "date": "2026-12-28",
+   "id": "gp_ae489d89-fb2e-4129-a0c9-0e8861202137",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Excellent for tracking daily sales and gaining insights into labor..💯💯",
+   "title": ""
+  },
   "gp_ae4dfc67-a42f-4cd0-8998-5962f1b30721": {
    "app": "Altametrics DAR",
    "author": "Umar Khan",
@@ -139251,6 +139265,16 @@
    "platform": "Google Play",
    "rating": 2,
    "text": "Keeps saying check internet connection. Everything else works but this app. I need it for my management..",
+   "title": ""
+  },
+  "gp_c666c764-07ca-4b5a-8a89-b69c9815773f": {
+   "app": "Altametrics DAR",
+   "author": "Sawyer Ford",
+   "date": "2026-12-29",
+   "id": "gp_c666c764-07ca-4b5a-8a89-b69c9815773f",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "A clear and practical experience for accessing work-related information, checking schedules, and keeping daily responsibilities organized through useful tools!!",
    "title": ""
   },
   "gp_c6fc5c26-c592-41c7-b695-2677c62cf063": {
@@ -157728,7 +157752,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-29T08:36:31Z",
+   "last_success": "2026-12-30T08:11:13Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157740,7 +157764,7 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-29T08:36:32Z",
+   "last_success": "2026-12-30T08:11:14Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157752,24 +157776,24 @@
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-29T08:36:32Z",
+   "last_success": "2026-12-30T08:11:14Z",
    "ok": true,
    "source": "auto",
    "summary": {
-    "rating": 4.68,
-    "total_ratings": 1489,
+    "rating": 4.67,
+    "total_ratings": 1495,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 100,
-   "last_success": "2026-12-29T08:36:30Z",
+   "fetched": 0,
+   "last_success": "2026-12-30T08:11:03Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.68,
-    "total_ratings": 19114,
+    "total_ratings": 19135,
     "total_reviews": null
    }
   },
@@ -157829,29 +157853,29 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 275,
-   "last_success": "2026-12-29T08:36:31Z",
+   "last_success": "2026-12-30T08:11:13Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.63,
-    "real_installs": 79937,
+    "real_installs": 79942,
     "total_ratings": 399,
     "total_reviews": 164
    }
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 149,
-   "last_success": "2026-12-29T08:36:31Z",
+   "fetched": 148,
+   "last_success": "2026-12-30T08:11:14Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.83,
-    "real_installs": 80580,
+    "real_installs": 80586,
     "total_ratings": 1016,
     "total_reviews": 111
    }
@@ -157859,30 +157883,30 @@
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-29T08:36:32Z",
+   "last_success": "2026-12-30T08:11:14Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "10,000+",
     "min_installs": 10000,
     "rating": 4.76,
-    "real_installs": 39441,
-    "total_ratings": 634,
+    "real_installs": 39447,
+    "total_ratings": 635,
     "total_reviews": 64
    }
   },
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-29T08:36:30Z",
+   "last_success": "2026-12-30T08:11:03Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "100,000+",
     "min_installs": 100000,
     "rating": 4.75,
-    "real_installs": 484049,
-    "total_ratings": 8522,
+    "real_installs": 484102,
+    "total_ratings": 8527,
     "total_reviews": 750
    }
   },
