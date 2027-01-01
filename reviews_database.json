@@ -131752,7 +131752,7 @@
    "2026-12-29": 79937,
    "2026-12-30": 79942,
    "2026-12-31": 79950,
-   "2027-01-01": 79958
+   "2027-01-01": 79960
   },
   "Google Play · Altametrics DAR": {
    "2026-12-09": 80395,
@@ -131778,7 +131778,7 @@
    "2026-12-29": 80580,
    "2026-12-30": 80586,
    "2026-12-31": 80598,
-   "2027-01-01": 80609
+   "2027-01-01": 80616
   },
   "Google Play · Altametrics Inventory Pro": {
    "2026-12-09": 39250,
@@ -131804,7 +131804,7 @@
    "2026-12-29": 39441,
    "2026-12-30": 39447,
    "2026-12-31": 39466,
-   "2027-01-01": 39476
+   "2027-01-01": 39478
   },
   "Google Play · Altametrics Schedules": {
    "2026-12-09": 482717,
@@ -131830,7 +131830,7 @@
    "2026-12-29": 484049,
    "2026-12-30": 484102,
    "2026-12-31": 484167,
-   "2027-01-01": 484232
+   "2027-01-01": 484290
   }
  },
  "downloads_status": {},
@@ -137923,6 +137923,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "amazing experience",
+   "title": ""
+  },
+  "gp_a4b80643-5349-4ebb-ac3a-398592982eb4": {
+   "app": "Altametrics DAR",
+   "author": "Anderson M.N",
+   "date": "2026-12-31",
+   "id": "gp_a4b80643-5349-4ebb-ac3a-398592982eb4",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "It makes tracking daily sales and labor costs extremely fast and simple\"",
    "title": ""
   },
   "gp_a523f9c0-b2dc-489f-8c9b-f7b1fb2c8e33": {
@@ -152375,6 +152385,106 @@
    "text": "This app is so terribly glitchy, it is practically unusable. It took me 3 days just to get the log in set up. Anytime i tried to open the app, it failed in a different way. Either got stuck in a loading loop, or it just crashed. It takes forever to load when it does, notifications do not clear properly, and it is a hassle to put in time off requests. Do not recommend",
    "title": "Horrible"
   },
+  "ios_14966911664": {
+   "app": "Altametrics Schedules",
+   "author": "CallNext26",
+   "date": "2026-12-27",
+   "id": "ios_14966911664",
+   "platform": "App Store",
+   "rating": 1,
+   "text": "It makes you pay for the app and the app doesn’t work",
+   "title": "Come on"
+  },
+  "ios_14978353935": {
+   "app": "Altametrics DAR",
+   "author": "SchillerBricen",
+   "date": "2026-12-30",
+   "id": "ios_14978353935",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Tracking business activity through sales information helps managers monitor performance and evaluate operational progress",
+   "title": "Sales Management Tools"
+  },
+  "ios_14979399369": {
+   "app": "Altametrics DAR",
+   "author": "sharyl refugia",
+   "date": "2026-12-30",
+   "id": "ios_14979399369",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Regular access to operational reports helps managers stay informed about sales activity and workforce requirements",
+   "title": "Daily Performance Monitoring"
+  },
+  "ios_14980228799": {
+   "app": "Altametrics DAR",
+   "author": "PicardLeviu",
+   "date": "2026-12-30",
+   "id": "ios_14980228799",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Performance information supports business planning by helping managers review operational trends and important activity details",
+   "title": "Business Growth Insights"
+  },
+  "ios_14981163978": {
+   "app": "Altametrics DAR",
+   "author": "Mckinnon Mitzie",
+   "date": "2026-12-30",
+   "id": "ios_14981163978",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Sales and workforce information provide helpful reference points when assessing business operations and planning improvements",
+   "title": "Performance Review Support"
+  },
+  "ios_14981359243": {
+   "app": "Altametrics DAR",
+   "author": "Pierre Mcelroy8",
+   "date": "2026-12-31",
+   "id": "ios_14981359243",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Business performance insights support a more organized approach to evaluating requirements and considering future operational needs",
+   "title": "Informed Business Planning"
+  },
+  "ios_14981503232": {
+   "app": "Altametrics DAR",
+   "author": "rico_yukikoh",
+   "date": "2026-12-31",
+   "id": "ios_14981503232",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Sales tracking features organize daily figures so managers can monitor performance and support informed business decisions with ease.",
+   "title": "Clear Sales Tracking"
+  },
+  "ios_14981535679": {
+   "app": "Altametrics DAR",
+   "author": "Vickers_Katlynp",
+   "date": "2026-12-31",
+   "id": "ios_14981535679",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Combining sales tracking with labor information offers managers a broader perspective on everyday business performance",
+   "title": "Sales And Labor Overview"
+  },
+  "ios_14981702489": {
+   "app": "Altametrics DAR",
+   "author": "lonnie lenore",
+   "date": "2026-12-31",
+   "id": "ios_14981702489",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Labor management tools help identify workforce requirements and support better planning for daily business operations.",
+   "title": "Labor Needs Overview"
+  },
+  "ios_14982203370": {
+   "app": "Altametrics DAR",
+   "author": "Cambell Kira",
+   "date": "2026-12-31",
+   "id": "ios_14982203370",
+   "platform": "App Store",
+   "rating": 5,
+   "text": "Performance tracking brings sales and labor data together, offering a clear view of overall business management needs.",
+   "title": "Performance at a Glance"
+  },
   "ios_1786000653": {
    "app": "Altametrics Schedules",
    "author": "Your boy, blue",
@@ -157809,8 +157919,8 @@
  "status": {
   "App Store · Altametrics Clock": {
    "error": "",
-   "fetched": 0,
-   "last_success": "2027-01-01T08:40:37Z",
+   "fetched": 487,
+   "last_success": "2027-01-01T17:02:57Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157821,8 +157931,8 @@
   },
   "App Store · Altametrics DAR": {
    "error": "",
-   "fetched": 0,
-   "last_success": "2027-01-01T08:40:38Z",
+   "fetched": 190,
+   "last_success": "2027-01-01T17:02:58Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157833,8 +157943,8 @@
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
-   "fetched": 0,
-   "last_success": "2027-01-01T08:40:38Z",
+   "fetched": 134,
+   "last_success": "2027-01-01T17:02:59Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157845,8 +157955,8 @@
   },
   "App Store · Altametrics Schedules": {
    "error": "",
-   "fetched": 0,
-   "last_success": "2027-01-01T08:40:36Z",
+   "fetched": 449,
+   "last_success": "2027-01-01T17:02:55Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157911,44 +158021,44 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 275,
-   "last_success": "2027-01-01T08:40:37Z",
+   "last_success": "2027-01-01T17:02:55Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.63,
-    "real_installs": 79958,
+    "real_installs": 79960,
     "total_ratings": 399,
     "total_reviews": 164
    }
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 149,
-   "last_success": "2027-01-01T08:40:37Z",
+   "fetched": 150,
+   "last_success": "2027-01-01T17:02:57Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.83,
-    "real_installs": 80609,
-    "total_ratings": 1018,
-    "total_reviews": 113
+    "real_installs": 80616,
+    "total_ratings": 1019,
+    "total_reviews": 115
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2027-01-01T08:40:38Z",
+   "last_success": "2027-01-01T17:02:59Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "10,000+",
     "min_installs": 10000,
     "rating": 4.74,
-    "real_installs": 39476,
+    "real_installs": 39478,
     "total_ratings": 638,
     "total_reviews": 64
    }
@@ -157956,15 +158066,15 @@
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2027-01-01T08:40:36Z",
+   "last_success": "2027-01-01T17:02:53Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "100,000+",
     "min_installs": 100000,
     "rating": 4.75,
-    "real_installs": 484232,
-    "total_ratings": 8532,
+    "real_installs": 484290,
+    "total_ratings": 8533,
     "total_reviews": 750
    }
   },
