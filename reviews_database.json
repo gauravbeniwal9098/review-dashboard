@@ -131751,7 +131751,8 @@
    "2026-12-28": 79933,
    "2026-12-29": 79937,
    "2026-12-30": 79942,
-   "2026-12-31": 79950
+   "2026-12-31": 79950,
+   "2027-01-01": 79958
   },
   "Google Play · Altametrics DAR": {
    "2026-12-09": 80395,
@@ -131776,7 +131777,8 @@
    "2026-12-28": 80580,
    "2026-12-29": 80580,
    "2026-12-30": 80586,
-   "2026-12-31": 80598
+   "2026-12-31": 80598,
+   "2027-01-01": 80609
   },
   "Google Play · Altametrics Inventory Pro": {
    "2026-12-09": 39250,
@@ -131801,7 +131803,8 @@
    "2026-12-28": 39436,
    "2026-12-29": 39441,
    "2026-12-30": 39447,
-   "2026-12-31": 39466
+   "2026-12-31": 39466,
+   "2027-01-01": 39476
   },
   "Google Play · Altametrics Schedules": {
    "2026-12-09": 482717,
@@ -131826,7 +131829,8 @@
    "2026-12-28": 483980,
    "2026-12-29": 484049,
    "2026-12-30": 484102,
-   "2026-12-31": 484167
+   "2026-12-31": 484167,
+   "2027-01-01": 484232
   }
  },
  "downloads_status": {},
@@ -133699,6 +133703,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "Altametrics Clock is a reliable and easy-to-use time tracking app that makes shift management smooth and efficient. It offers accurate clock-in/out features with real-time updates, helping teams stay organized and productive.☑️",
+   "title": ""
+  },
+  "gp_2d0f5746-47c0-4ce4-92a4-b6279b8f73b3": {
+   "app": "Altametrics DAR",
+   "author": "Alice Ann",
+   "date": "2026-12-31",
+   "id": "gp_2d0f5746-47c0-4ce4-92a4-b6279b8f73b3",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "A well-developed application with fantastic potential!!",
    "title": ""
   },
   "gp_2d19e854-1392-4fcd-b9af-3563d4f2e155": {
@@ -136639,6 +136653,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "Very handy🇺🇲🇺🇲",
+   "title": ""
+  },
+  "gp_835335d8-fae4-4f74-90ed-8066f2cc139a": {
+   "app": "Altametrics DAR",
+   "author": "James Hunt J.H",
+   "date": "2026-12-30",
+   "id": "gp_835335d8-fae4-4f74-90ed-8066f2cc139a",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Organize daily business activities with practical reporting tools and a simple interface that streamlines routine management and record-keeping in the workplace.....",
    "title": ""
   },
   "gp_836efe7d-fc6e-49b7-b1cf-d321fc39ca55": {
@@ -140559,6 +140583,16 @@
    "platform": "Google Play",
    "rating": 5,
    "text": "An easy-to-use scheduling app for organizing employee shifts and managing work hours.👍",
+   "title": ""
+  },
+  "gp_e68424b5-4f66-4df2-b226-fd6b7179c576": {
+   "app": "Altametrics DAR",
+   "author": "Prov As",
+   "date": "2026-12-30",
+   "id": "gp_e68424b5-4f66-4df2-b226-fd6b7179c576",
+   "platform": "Google Play",
+   "rating": 5,
+   "text": "Excellent sales and labor statistics\"",
    "title": ""
   },
   "gp_e6928070-4647-4e6b-94b3-fab6aa4ee870": {
@@ -157776,7 +157810,7 @@
   "App Store · Altametrics Clock": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-31T08:13:28Z",
+   "last_success": "2027-01-01T08:40:37Z",
    "ok": true,
    "source": "auto",
    "summary": {
@@ -157788,36 +157822,36 @@
   "App Store · Altametrics DAR": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-31T08:13:28Z",
+   "last_success": "2027-01-01T08:40:38Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.8,
-    "total_ratings": 4125,
+    "total_ratings": 4137,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-31T08:13:29Z",
+   "last_success": "2027-01-01T08:40:38Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.68,
-    "total_ratings": 1497,
+    "total_ratings": 1501,
     "total_reviews": null
    }
   },
   "App Store · Altametrics Schedules": {
    "error": "",
    "fetched": 0,
-   "last_success": "2026-12-31T08:13:27Z",
+   "last_success": "2027-01-01T08:40:36Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "rating": 4.68,
-    "total_ratings": 19143,
+    "total_ratings": 19151,
     "total_reviews": null
    }
   },
@@ -157877,60 +157911,60 @@
   "Google Play · Altametrics Clock": {
    "error": "",
    "fetched": 275,
-   "last_success": "2026-12-31T08:13:27Z",
+   "last_success": "2027-01-01T08:40:37Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.63,
-    "real_installs": 79950,
+    "real_installs": 79958,
     "total_ratings": 399,
     "total_reviews": 164
    }
   },
   "Google Play · Altametrics DAR": {
    "error": "",
-   "fetched": 148,
-   "last_success": "2026-12-31T08:13:28Z",
+   "fetched": 149,
+   "last_success": "2027-01-01T08:40:37Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "50,000+",
     "min_installs": 50000,
     "rating": 4.83,
-    "real_installs": 80598,
-    "total_ratings": 1017,
-    "total_reviews": 112
+    "real_installs": 80609,
+    "total_ratings": 1018,
+    "total_reviews": 113
    }
   },
   "Google Play · Altametrics Inventory Pro": {
    "error": "",
    "fetched": 87,
-   "last_success": "2026-12-31T08:13:28Z",
+   "last_success": "2027-01-01T08:40:38Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "10,000+",
     "min_installs": 10000,
-    "rating": 4.76,
-    "real_installs": 39466,
-    "total_ratings": 636,
+    "rating": 4.74,
+    "real_installs": 39476,
+    "total_ratings": 638,
     "total_reviews": 64
    }
   },
   "Google Play · Altametrics Schedules": {
    "error": "",
    "fetched": 300,
-   "last_success": "2026-12-31T08:13:26Z",
+   "last_success": "2027-01-01T08:40:36Z",
    "ok": true,
    "source": "auto",
    "summary": {
     "installs_label": "100,000+",
     "min_installs": 100000,
     "rating": 4.75,
-    "real_installs": 484167,
-    "total_ratings": 8529,
+    "real_installs": 484232,
+    "total_ratings": 8532,
     "total_reviews": 750
    }
   },
